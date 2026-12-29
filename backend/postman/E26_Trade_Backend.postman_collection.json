@@ -1,0 +1,234 @@
+{
+  "info": {
+    "name": "E26 Trade – Distributor & Wholesale Backend API",
+    "description": "Complete Postman collection for E26 Trade standalone Express + TypeScript backend (in-memory mock store).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:5000" },
+    { "key": "token", "value": "" }
+  ],
+  "auth": {
+    "type": "bearer",
+    "bearer": [{ "key": "token", "value": "{{token}}", "type": "string" }]
+  },
+  "item": [
+    {
+      "name": "1. Authentication",
+      "item": [
+        {
+          "name": "Login (Admin)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "const res = pm.response.json();",
+                  "if (res.data && res.data.token) { pm.collectionVariables.set('token', res.data.token); }"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"email\": \"admin@e26trade.com\",\n  \"password\": \"password123\"\n}" },
+            "url": "{{baseUrl}}/api/auth/login"
+          }
+        },
+        {
+          "name": "Get Current Profile",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/auth/me" }
+        },
+        {
+          "name": "Logout",
+          "request": { "method": "POST", "url": "{{baseUrl}}/api/auth/logout" }
+        }
+      ]
+    },
+    {
+      "name": "2. User Management (Admin)",
+      "item": [
+        {
+          "name": "List Users",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/users" }
+        },
+        {
+          "name": "Create User",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"fullName\": \"Aarav Desai\",\n  \"email\": \"aarav.sales@e26trade.com\",\n  \"phoneNumber\": \"+91 98200 12345\",\n  \"password\": \"password123\",\n  \"role\": \"SALES\",\n  \"territory\": \"West Zone\"\n}"
+            },
+            "url": "{{baseUrl}}/api/users"
+          }
+        },
+        {
+          "name": "Get User by ID",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/users/USR-1002" }
+        },
+        {
+          "name": "Activate / Deactivate User",
+          "request": {
+            "method": "PATCH",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"status\": \"Inactive\"\n}" },
+            "url": "{{baseUrl}}/api/users/USR-1006/status"
+          }
+        }
+      ]
+    },
+    {
+      "name": "3. Dealers & Retailers",
+      "item": [
+        { "name": "List Dealers", "request": { "method": "GET", "url": "{{baseUrl}}/api/dealers" } },
+        {
+          "name": "Register Dealer",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Deccan Trade Partners\",\n  \"contactPerson\": \"Imran Siddiqui\",\n  \"email\": \"procurement@deccantrade.com\",\n  \"phone\": \"+91 99120 44312\",\n  \"address\": \"Plot 9, Madhapur, Hyderabad\",\n  \"region\": \"Hyderabad\",\n  \"tier\": \"Gold\",\n  \"creditLimit\": 150000,\n  \"assignedSalesRepId\": \"USR-1002\"\n}"
+            },
+            "url": "{{baseUrl}}/api/dealers"
+          }
+        },
+        { "name": "Get Dealer Balance", "request": { "method": "GET", "url": "{{baseUrl}}/api/dealers/DLR-1001/balance" } },
+        { "name": "List Retailers", "request": { "method": "GET", "url": "{{baseUrl}}/api/retailers" } },
+        {
+          "name": "Register Retailer",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"storeName\": \"CityMart Superstore\",\n  \"ownerName\": \"Nitin Joshi\",\n  \"email\": \"nitin@citymart.in\",\n  \"phone\": \"+91 98230 11234\",\n  \"city\": \"Pune\",\n  \"address\": \"FC Road, Pune\",\n  \"linkedDealerId\": \"DLR-1001\"\n}"
+            },
+            "url": "{{baseUrl}}/api/retailers"
+          }
+        }
+      ]
+    },
+    {
+      "name": "4. Products, Suppliers & Pricing",
+      "item": [
+        { "name": "List Products", "request": { "method": "GET", "url": "{{baseUrl}}/api/products" } },
+        {
+          "name": "Create Product",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"sku\": \"E26-TL-605\",\n  \"name\": \"Brushless Impact Driver Kit\",\n  \"category\": \"Power Tools\",\n  \"description\": \"18V industrial cordless driver\",\n  \"unit\": \"Kits\",\n  \"baseWholesalePrice\": 140,\n  \"mrp\": 195,\n  \"taxRate\": 18\n}"
+            },
+            "url": "{{baseUrl}}/api/products"
+          }
+        },
+        { "name": "List Suppliers", "request": { "method": "GET", "url": "{{baseUrl}}/api/suppliers" } },
+        { "name": "List Pricing & Promotions", "request": { "method": "GET", "url": "{{baseUrl}}/api/pricing" } },
+        {
+          "name": "Set Dealer Custom Price",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"dealerId\": \"DLR-1001\",\n  \"productId\": \"PRD-1002\",\n  \"customPrice\": 42\n}"
+            },
+            "url": "{{baseUrl}}/api/pricing/dealer-prices"
+          }
+        }
+      ]
+    },
+    {
+      "name": "5. Sales Orders",
+      "item": [
+        { "name": "List Orders", "request": { "method": "GET", "url": "{{baseUrl}}/api/orders" } },
+        {
+          "name": "Create Sales Order (Reserves Stock)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"dealerId\": \"DLR-1001\",\n  \"warehouseId\": \"WH-1001\",\n  \"promoCode\": \"BULK5\",\n  \"items\": [\n    { \"productId\": \"PRD-1001\", \"quantity\": 25 }\n  ]\n}"
+            },
+            "url": "{{baseUrl}}/api/orders"
+          }
+        },
+        {
+          "name": "Approve Order",
+          "request": {
+            "method": "PATCH",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"status\": \"APPROVED\"\n}" },
+            "url": "{{baseUrl}}/api/orders/ORD-1001/status"
+          }
+        }
+      ]
+    },
+    {
+      "name": "6. Inventory, Warehouse & Dispatch",
+      "item": [
+        { "name": "View Inventory", "request": { "method": "GET", "url": "{{baseUrl}}/api/inventory" } },
+        { "name": "Low Stock Alerts", "request": { "method": "GET", "url": "{{baseUrl}}/api/inventory/alerts/low-stock" } },
+        { "name": "Stock Movements", "request": { "method": "GET", "url": "{{baseUrl}}/api/inventory/movements" } },
+        { "name": "List Warehouses", "request": { "method": "GET", "url": "{{baseUrl}}/api/warehouse" } },
+        {
+          "name": "Record Goods Receipt (GRN)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"warehouseId\": \"WH-1001\",\n  \"supplierId\": \"SUP-1001\",\n  \"items\": [{ \"productId\": \"PRD-1002\", \"quantity\": 100 }]\n}"
+            },
+            "url": "{{baseUrl}}/api/warehouse/goods-receipt"
+          }
+        },
+        {
+          "name": "Create Dispatch (Deducts Stock)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"orderId\": \"ORD-1001\",\n  \"vehicleNumber\": \"MH-04-AB-1234\",\n  \"driverName\": \"Suresh Kumar\",\n  \"driverPhone\": \"+91 98200 11223\"\n}"
+            },
+            "url": "{{baseUrl}}/api/dispatch"
+          }
+        }
+      ]
+    },
+    {
+      "name": "7. Invoices, Payments, Returns & Reports",
+      "item": [
+        { "name": "List Invoices", "request": { "method": "GET", "url": "{{baseUrl}}/api/invoices" } },
+        {
+          "name": "Record Partial / Full Payment",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"invoiceId\": \"INV-1001\",\n  \"amount\": 2500,\n  \"method\": \"NEFT_RTGS\",\n  \"reference\": \"UTR12345678\"\n}"
+            },
+            "url": "{{baseUrl}}/api/payments"
+          }
+        },
+        { "name": "Overdue Payments", "request": { "method": "GET", "url": "{{baseUrl}}/api/payments/overdue" } },
+        { "name": "List Returns & Credit Notes", "request": { "method": "GET", "url": "{{baseUrl}}/api/returns" } },
+        { "name": "Sales Report", "request": { "method": "GET", "url": "{{baseUrl}}/api/reports/sales" } },
+        { "name": "Inventory Report", "request": { "method": "GET", "url": "{{baseUrl}}/api/reports/inventory" } },
+        { "name": "Outstanding Report", "request": { "method": "GET", "url": "{{baseUrl}}/api/reports/outstanding" } },
+        { "name": "Collections Report", "request": { "method": "GET", "url": "{{baseUrl}}/api/reports/collections" } },
+        { "name": "Activity Logs", "request": { "method": "GET", "url": "{{baseUrl}}/api/reports/activity" } }
+      ]
+    }
+  ]
+}

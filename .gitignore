@@ -22,3 +22,15 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Local secrets and generated test artifacts
+.env
+.env.*
+!.env.example
+tmp/
+outputs/
+.agents/
+.claude/
+.cursor/
+.devin/
+*.xlsx

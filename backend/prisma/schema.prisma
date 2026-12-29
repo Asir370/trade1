@@ -1,0 +1,300 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model activity_logs {
+  id          String   @id
+  actor_id    String
+  actor_role  String
+  action      String
+  entity_type String
+  entity_id   String
+  details     String
+  created_at  DateTime @db.Timestamptz(6)
+}
+
+model credit_notes {
+  id                 String   @id
+  credit_note_number String   @unique
+  return_id          String
+  dealer_id          String
+  amount             Decimal  @db.Decimal(14, 2)
+  status             String
+  created_at         DateTime @db.Timestamptz(6)
+}
+
+model dealer_product_prices {
+  dealer_id    String
+  product_id   String
+  custom_price Decimal @db.Decimal(14, 2)
+
+  @@id([dealer_id, product_id])
+}
+
+model dealers {
+  id                    String   @id
+  name                  String
+  contact_person        String
+  email                 String
+  phone                 String
+  address               String   @default("")
+  region                String
+  tier                  String
+  credit_limit          Decimal  @default(0) @db.Decimal(14, 2)
+  outstanding_balance   Decimal  @default(0) @db.Decimal(14, 2)
+  price_list_id         String?
+  assigned_sales_rep_id String?
+  status                String   @default("Active")
+  created_at            DateTime @db.Timestamptz(6)
+  updated_at            DateTime @db.Timestamptz(6)
+}
+
+model dispatches {
+  id             String    @id
+  challan_number String    @unique
+  order_id       String
+  order_number   String
+  dealer_id      String
+  warehouse_id   String
+  vehicle_number String
+  driver_name    String
+  driver_phone   String
+  status         String
+  failure_reason String?
+  dispatched_at  DateTime  @db.Timestamptz(6)
+  delivered_at   DateTime? @db.Timestamptz(6)
+  updated_at     DateTime  @db.Timestamptz(6)
+}
+
+model goods_receipts {
+  id           String   @id
+  grn_number   String   @unique
+  warehouse_id String
+  supplier_id  String?
+  items        Json     @default("[]")
+  received_by  String
+  created_at   DateTime @db.Timestamptz(6)
+}
+
+model inventory {
+  id            String   @id
+  product_id    String
+  warehouse_id  String
+  on_hand_qty   Int      @default(0)
+  reserved_qty  Int      @default(0)
+  reorder_level Int      @default(50)
+  updated_at    DateTime @db.Timestamptz(6)
+}
+
+model invoices {
+  id                 String   @id
+  invoice_number     String   @unique
+  order_id           String
+  order_number       String
+  dealer_id          String
+  dealer_name        String
+  subtotal           Decimal  @db.Decimal(14, 2)
+  tax_amount         Decimal  @default(0) @db.Decimal(14, 2)
+  total_amount       Decimal  @db.Decimal(14, 2)
+  paid_amount        Decimal  @default(0) @db.Decimal(14, 2)
+  outstanding_amount Decimal  @db.Decimal(14, 2)
+  issue_date         String
+  due_date           String
+  status             String
+  created_at         DateTime @db.Timestamptz(6)
+  updated_at         DateTime @db.Timestamptz(6)
+}
+
+model orders {
+  id                    String   @id
+  order_number          String   @unique
+  dealer_id             String
+  dealer_name           String
+  sales_rep_id          String?
+  warehouse_id          String
+  promo_code            String?
+  items                 Json     @default("[]")
+  subtotal              Decimal  @db.Decimal(14, 2)
+  promo_discount_amount Decimal  @default(0) @db.Decimal(14, 2)
+  tax_total             Decimal  @default(0) @db.Decimal(14, 2)
+  total_amount          Decimal  @db.Decimal(14, 2)
+  status                String
+  stock_reserved        Boolean  @default(false)
+  notes                 String?
+  created_by            String
+  created_at            DateTime @db.Timestamptz(6)
+  updated_at            DateTime @db.Timestamptz(6)
+}
+
+model payments {
+  id             String   @id
+  receipt_number String   @unique
+  invoice_id     String
+  invoice_number String
+  dealer_id      String
+  amount         Decimal  @db.Decimal(14, 2)
+  method         String
+  type           String
+  reference      String?
+  recorded_by    String
+  created_at     DateTime @db.Timestamptz(6)
+}
+
+model price_lists {
+  id               String   @id
+  name             String
+  tier             String
+  discount_percent Decimal  @default(0) @db.Decimal(6, 2)
+  effective_from   String
+  status           String   @default("Active")
+  created_at       DateTime @db.Timestamptz(6)
+  updated_at       DateTime @db.Timestamptz(6)
+}
+
+model products {
+  id                   String   @id
+  sku                  String   @unique
+  name                 String
+  category             String
+  description          String   @default("")
+  unit                 String
+  base_wholesale_price Decimal  @db.Decimal(14, 2)
+  mrp                  Decimal  @db.Decimal(14, 2)
+  tax_rate             Decimal  @default(0) @db.Decimal(6, 2)
+  status               String   @default("Active")
+  created_at           DateTime @db.Timestamptz(6)
+  updated_at           DateTime @db.Timestamptz(6)
+  unit_cost            Decimal? @db.Decimal(14, 2)
+  reorder_level        Int      @default(50)
+  supplier_id          String?
+}
+
+model promotions {
+  id               String  @id
+  code             String  @unique
+  name             String
+  discount_percent Decimal @db.Decimal(6, 2)
+  min_order_amount Decimal @default(0) @db.Decimal(14, 2)
+  valid_from       String
+  valid_to         String
+  active           Boolean @default(true)
+}
+
+model retailers {
+  id                    String   @id
+  store_name            String
+  owner_name            String
+  email                 String
+  phone                 String
+  city                  String
+  address               String   @default("")
+  linked_dealer_id      String?
+  assigned_sales_rep_id String?
+  status                String   @default("Active")
+  created_at            DateTime @db.Timestamptz(6)
+  updated_at            DateTime @db.Timestamptz(6)
+}
+
+model returns {
+  id                  String   @id
+  return_number       String   @unique
+  order_id            String
+  dealer_id           String
+  warehouse_id        String
+  items               Json     @default("[]")
+  total_return_amount Decimal  @db.Decimal(14, 2)
+  status              String
+  credit_note_id      String?
+  reviewed_by         String?
+  created_at          DateTime @db.Timestamptz(6)
+  updated_at          DateTime @db.Timestamptz(6)
+}
+
+model stock_allocations {
+  id             String   @id
+  order_id       String
+  warehouse_id   String
+  picking_status String
+  assigned_to    String?
+  updated_at     DateTime @db.Timestamptz(6)
+}
+
+model stock_movements {
+  id           String   @id
+  product_id   String
+  warehouse_id String
+  type         String
+  quantity     Int
+  reference_id String
+  reason       String?
+  performed_by String
+  created_at   DateTime @db.Timestamptz(6)
+}
+
+model suppliers {
+  id               String   @id
+  name             String
+  category         String
+  contact_person   String
+  email            String
+  phone            String
+  address          String   @default("")
+  lead_time_days   Int      @default(0)
+  product_ids      Json     @default("[]")
+  purchase_history Json     @default("[]")
+  status           String   @default("Active")
+  created_at       DateTime @db.Timestamptz(6)
+  updated_at       DateTime @db.Timestamptz(6)
+}
+
+model token_blacklist {
+  token      String   @id
+  created_at DateTime @default(now()) @db.Timestamptz(6)
+}
+
+model users {
+  id            String    @id
+  full_name     String
+  email         String    @unique
+  phone_number  String    @default("")
+  password_hash String
+  role          String
+  status        String    @default("Active")
+  territory     String?
+  dealer_id     String?
+  retailer_id   String?
+  created_at    DateTime  @db.Timestamptz(6)
+  updated_at    DateTime  @db.Timestamptz(6)
+  last_login    DateTime? @db.Timestamptz(6)
+}
+
+model warehouses {
+  id             String   @id
+  code           String   @unique
+  name           String
+  location       String
+  manager_name   String
+  capacity_units Int      @default(0)
+  status         String   @default("Active")
+  created_at     DateTime @db.Timestamptz(6)
+}
+
+model core_operations {
+  id             String   @id
+  operation_type String
+  reference_id   String?
+  status         String   @default("OPEN")
+  owner_id       String?
+  territory      String?
+  payload        Json     @default("{}")
+  created_at     DateTime @db.Timestamptz(6)
+  updated_at     DateTime @db.Timestamptz(6)
+
+  @@index([operation_type, status])
+  @@index([territory])
+}
