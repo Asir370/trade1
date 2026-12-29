@@ -1,0 +1,1001 @@
+sku,name,category,supplier,unit,baseWholesalePrice,unitCost,mrp,taxRate,reorderLevel,initialStockQty
+STRESS-0001,Stress Product 0001,Beverages,Metro Beverages Co,Unit,51,36,61,5,50,100
+STRESS-0002,Stress Product 0002,Edible Oils,Apex Foods Supply,Unit,52,37,62,10,50,100
+STRESS-0003,Stress Product 0003,Grains,FreshFoods Wholesale,Unit,53,38,63,15,50,100
+STRESS-0004,Stress Product 0004,Spices,Metro Beverages Co,Unit,54,39,64,20,50,100
+STRESS-0005,Stress Product 0005,Snacks,Apex Foods Supply,Unit,55,40,65,0,50,100
+STRESS-0006,Stress Product 0006,Dairy,FreshFoods Wholesale,Unit,56,41,66,5,50,100
+STRESS-0007,Stress Product 0007,Bakery,Metro Beverages Co,Unit,57,42,67,10,50,100
+STRESS-0008,Stress Product 0008,Household,Apex Foods Supply,Unit,58,43,68,15,50,100
+STRESS-0009,Stress Product 0009,Beverages,FreshFoods Wholesale,Unit,59,44,69,20,50,100
+STRESS-0010,Stress Product 0010,Edible Oils,Metro Beverages Co,Unit,60,45,70,0,50,100
+STRESS-0011,Stress Product 0011,Grains,Apex Foods Supply,Unit,61,46,71,5,50,100
+STRESS-0012,Stress Product 0012,Spices,FreshFoods Wholesale,Unit,62,47,72,10,50,100
+STRESS-0013,Stress Product 0013,Snacks,Metro Beverages Co,Unit,63,48,73,15,50,100
+STRESS-0014,Stress Product 0014,Dairy,Apex Foods Supply,Unit,64,49,74,20,50,100
+STRESS-0015,Stress Product 0015,Bakery,FreshFoods Wholesale,Unit,65,50,75,0,50,100
+STRESS-0016,Stress Product 0016,Household,Metro Beverages Co,Unit,66,51,76,5,50,100
+STRESS-0017,Stress Product 0017,Beverages,Apex Foods Supply,Unit,67,52,77,10,50,100
+STRESS-0018,Stress Product 0018,Edible Oils,FreshFoods Wholesale,Unit,68,53,78,15,50,100
+STRESS-0019,Stress Product 0019,Grains,Metro Beverages Co,Unit,69,54,79,20,50,100
+STRESS-0020,Stress Product 0020,Spices,Apex Foods Supply,Unit,70,55,80,0,50,100
+STRESS-0021,Stress Product 0021,Snacks,FreshFoods Wholesale,Unit,71,56,81,5,50,100
+STRESS-0022,Stress Product 0022,Dairy,Metro Beverages Co,Unit,72,57,82,10,50,100
+STRESS-0023,Stress Product 0023,Bakery,Apex Foods Supply,Unit,73,58,83,15,50,100
+STRESS-0024,Stress Product 0024,Household,FreshFoods Wholesale,Unit,74,59,84,20,50,100
+STRESS-0025,Stress Product 0025,Beverages,Metro Beverages Co,Unit,75,60,85,0,50,100
+STRESS-0026,Stress Product 0026,Edible Oils,Apex Foods Supply,Unit,76,61,86,5,50,100
+STRESS-0027,Stress Product 0027,Grains,FreshFoods Wholesale,Unit,77,62,87,10,50,100
+STRESS-0028,Stress Product 0028,Spices,Metro Beverages Co,Unit,78,63,88,15,50,100
+STRESS-0029,Stress Product 0029,Snacks,Apex Foods Supply,Unit,79,64,89,20,50,100
+STRESS-0030,Stress Product 0030,Dairy,FreshFoods Wholesale,Unit,80,65,90,0,50,100
+STRESS-0031,Stress Product 0031,Bakery,Metro Beverages Co,Unit,81,66,91,5,50,100
+STRESS-0032,Stress Product 0032,Household,Apex Foods Supply,Unit,82,67,92,10,50,100
+STRESS-0033,Stress Product 0033,Beverages,FreshFoods Wholesale,Unit,83,68,93,15,50,100
+STRESS-0034,Stress Product 0034,Edible Oils,Metro Beverages Co,Unit,84,69,94,20,50,100
+STRESS-0035,Stress Product 0035,Grains,Apex Foods Supply,Unit,85,70,95,0,50,100
+STRESS-0036,Stress Product 0036,Spices,FreshFoods Wholesale,Unit,86,71,96,5,50,100
+STRESS-0037,Stress Product 0037,Snacks,Metro Beverages Co,Unit,87,72,97,10,50,100
+STRESS-0038,Stress Product 0038,Dairy,Apex Foods Supply,Unit,88,73,98,15,50,100
+STRESS-0039,Stress Product 0039,Bakery,FreshFoods Wholesale,Unit,89,74,99,20,50,100
+STRESS-0040,Stress Product 0040,Household,Metro Beverages Co,Unit,90,75,100,0,50,100
+STRESS-0041,Stress Product 0041,Beverages,Apex Foods Supply,Unit,91,76,101,5,50,100
+STRESS-0042,Stress Product 0042,Edible Oils,FreshFoods Wholesale,Unit,92,77,102,10,50,100
+STRESS-0043,Stress Product 0043,Grains,Metro Beverages Co,Unit,93,78,103,15,50,100
+STRESS-0044,Stress Product 0044,Spices,Apex Foods Supply,Unit,94,79,104,20,50,100
+STRESS-0045,Stress Product 0045,Snacks,FreshFoods Wholesale,Unit,95,80,105,0,50,100
+STRESS-0046,Stress Product 0046,Dairy,Metro Beverages Co,Unit,96,81,106,5,50,100
+STRESS-0047,Stress Product 0047,Bakery,Apex Foods Supply,Unit,97,82,107,10,50,100
+STRESS-0048,Stress Product 0048,Household,FreshFoods Wholesale,Unit,98,83,108,15,50,100
+STRESS-0049,Stress Product 0049,Beverages,Metro Beverages Co,Unit,99,84,109,20,50,100
+STRESS-0050,Stress Product 0050,Edible Oils,Apex Foods Supply,Unit,100,85,110,0,50,100
+STRESS-0051,Stress Product 0051,Grains,FreshFoods Wholesale,Unit,101,86,111,5,50,100
+STRESS-0052,Stress Product 0052,Spices,Metro Beverages Co,Unit,102,87,112,10,50,100
+STRESS-0053,Stress Product 0053,Snacks,Apex Foods Supply,Unit,103,88,113,15,50,100
+STRESS-0054,Stress Product 0054,Dairy,FreshFoods Wholesale,Unit,104,89,114,20,50,100
+STRESS-0055,Stress Product 0055,Bakery,Metro Beverages Co,Unit,105,90,115,0,50,100
+STRESS-0056,Stress Product 0056,Household,Apex Foods Supply,Unit,106,91,116,5,50,100
+STRESS-0057,Stress Product 0057,Beverages,FreshFoods Wholesale,Unit,107,92,117,10,50,100
+STRESS-0058,Stress Product 0058,Edible Oils,Metro Beverages Co,Unit,108,93,118,15,50,100
+STRESS-0059,Stress Product 0059,Grains,Apex Foods Supply,Unit,109,94,119,20,50,100
+STRESS-0060,Stress Product 0060,Spices,FreshFoods Wholesale,Unit,110,95,120,0,50,100
+STRESS-0061,Stress Product 0061,Snacks,Metro Beverages Co,Unit,111,96,121,5,50,100
+STRESS-0062,Stress Product 0062,Dairy,Apex Foods Supply,Unit,112,97,122,10,50,100
+STRESS-0063,Stress Product 0063,Bakery,FreshFoods Wholesale,Unit,113,98,123,15,50,100
+STRESS-0064,Stress Product 0064,Household,Metro Beverages Co,Unit,114,99,124,20,50,100
+STRESS-0065,Stress Product 0065,Beverages,Apex Foods Supply,Unit,115,100,125,0,50,100
+STRESS-0066,Stress Product 0066,Edible Oils,FreshFoods Wholesale,Unit,116,101,126,5,50,100
+STRESS-0067,Stress Product 0067,Grains,Metro Beverages Co,Unit,117,102,127,10,50,100
+STRESS-0068,Stress Product 0068,Spices,Apex Foods Supply,Unit,118,103,128,15,50,100
+STRESS-0069,Stress Product 0069,Snacks,FreshFoods Wholesale,Unit,119,104,129,20,50,100
+STRESS-0070,Stress Product 0070,Dairy,Metro Beverages Co,Unit,120,105,130,0,50,100
+STRESS-0071,Stress Product 0071,Bakery,Apex Foods Supply,Unit,121,106,131,5,50,100
+STRESS-0072,Stress Product 0072,Household,FreshFoods Wholesale,Unit,122,107,132,10,50,100
+STRESS-0073,Stress Product 0073,Beverages,Metro Beverages Co,Unit,123,108,133,15,50,100
+STRESS-0074,Stress Product 0074,Edible Oils,Apex Foods Supply,Unit,124,109,134,20,50,100
+STRESS-0075,Stress Product 0075,Grains,FreshFoods Wholesale,Unit,125,110,135,0,50,100
+STRESS-0076,Stress Product 0076,Spices,Metro Beverages Co,Unit,126,111,136,5,50,100
+STRESS-0077,Stress Product 0077,Snacks,Apex Foods Supply,Unit,127,112,137,10,50,100
+STRESS-0078,Stress Product 0078,Dairy,FreshFoods Wholesale,Unit,128,113,138,15,50,100
+STRESS-0079,Stress Product 0079,Bakery,Metro Beverages Co,Unit,129,114,139,20,50,100
+STRESS-0080,Stress Product 0080,Household,Apex Foods Supply,Unit,130,115,140,0,50,100
+STRESS-0081,Stress Product 0081,Beverages,FreshFoods Wholesale,Unit,131,116,141,5,50,100
+STRESS-0082,Stress Product 0082,Edible Oils,Metro Beverages Co,Unit,132,117,142,10,50,100
+STRESS-0083,Stress Product 0083,Grains,Apex Foods Supply,Unit,133,118,143,15,50,100
+STRESS-0084,Stress Product 0084,Spices,FreshFoods Wholesale,Unit,134,119,144,20,50,100
+STRESS-0085,Stress Product 0085,Snacks,Metro Beverages Co,Unit,135,120,145,0,50,100
+STRESS-0086,Stress Product 0086,Dairy,Apex Foods Supply,Unit,136,121,146,5,50,100
+STRESS-0087,Stress Product 0087,Bakery,FreshFoods Wholesale,Unit,137,122,147,10,50,100
+STRESS-0088,Stress Product 0088,Household,Metro Beverages Co,Unit,138,123,148,15,50,100
+STRESS-0089,Stress Product 0089,Beverages,Apex Foods Supply,Unit,139,124,149,20,50,100
+STRESS-0090,Stress Product 0090,Edible Oils,FreshFoods Wholesale,Unit,140,125,150,0,50,100
+STRESS-0091,Stress Product 0091,Grains,Metro Beverages Co,Unit,141,126,151,5,50,100
+STRESS-0092,Stress Product 0092,Spices,Apex Foods Supply,Unit,142,127,152,10,50,100
+STRESS-0093,Stress Product 0093,Snacks,FreshFoods Wholesale,Unit,143,128,153,15,50,100
+STRESS-0094,Stress Product 0094,Dairy,Metro Beverages Co,Unit,144,129,154,20,50,100
+STRESS-0095,Stress Product 0095,Bakery,Apex Foods Supply,Unit,145,130,155,0,50,100
+STRESS-0096,Stress Product 0096,Household,FreshFoods Wholesale,Unit,146,131,156,5,50,100
+STRESS-0097,Stress Product 0097,Beverages,Metro Beverages Co,Unit,147,132,157,10,50,100
+STRESS-0098,Stress Product 0098,Edible Oils,Apex Foods Supply,Unit,148,133,158,15,50,100
+STRESS-0099,Stress Product 0099,Grains,FreshFoods Wholesale,Unit,149,134,159,20,50,100
+STRESS-0100,Stress Product 0100,Spices,Metro Beverages Co,Unit,150,135,160,0,50,100
+STRESS-0101,Stress Product 0101,Snacks,Apex Foods Supply,Unit,151,136,161,5,50,100
+STRESS-0102,Stress Product 0102,Dairy,FreshFoods Wholesale,Unit,152,137,162,10,50,100
+STRESS-0103,Stress Product 0103,Bakery,Metro Beverages Co,Unit,153,138,163,15,50,100
+STRESS-0104,Stress Product 0104,Household,Apex Foods Supply,Unit,154,139,164,20,50,100
+STRESS-0105,Stress Product 0105,Beverages,FreshFoods Wholesale,Unit,155,140,165,0,50,100
+STRESS-0106,Stress Product 0106,Edible Oils,Metro Beverages Co,Unit,156,141,166,5,50,100
+STRESS-0107,Stress Product 0107,Grains,Apex Foods Supply,Unit,157,142,167,10,50,100
+STRESS-0108,Stress Product 0108,Spices,FreshFoods Wholesale,Unit,158,143,168,15,50,100
+STRESS-0109,Stress Product 0109,Snacks,Metro Beverages Co,Unit,159,144,169,20,50,100
+STRESS-0110,Stress Product 0110,Dairy,Apex Foods Supply,Unit,160,145,170,0,50,100
+STRESS-0111,Stress Product 0111,Bakery,FreshFoods Wholesale,Unit,161,146,171,5,50,100
+STRESS-0112,Stress Product 0112,Household,Metro Beverages Co,Unit,162,147,172,10,50,100
+STRESS-0113,Stress Product 0113,Beverages,Apex Foods Supply,Unit,163,148,173,15,50,100
+STRESS-0114,Stress Product 0114,Edible Oils,FreshFoods Wholesale,Unit,164,149,174,20,50,100
+STRESS-0115,Stress Product 0115,Grains,Metro Beverages Co,Unit,165,150,175,0,50,100
+STRESS-0116,Stress Product 0116,Spices,Apex Foods Supply,Unit,166,151,176,5,50,100
+STRESS-0117,Stress Product 0117,Snacks,FreshFoods Wholesale,Unit,167,152,177,10,50,100
+STRESS-0118,Stress Product 0118,Dairy,Metro Beverages Co,Unit,168,153,178,15,50,100
+STRESS-0119,Stress Product 0119,Bakery,Apex Foods Supply,Unit,169,154,179,20,50,100
+STRESS-0120,Stress Product 0120,Household,FreshFoods Wholesale,Unit,170,155,180,0,50,100
+STRESS-0121,Stress Product 0121,Beverages,Metro Beverages Co,Unit,171,156,181,5,50,100
+STRESS-0122,Stress Product 0122,Edible Oils,Apex Foods Supply,Unit,172,157,182,10,50,100
+STRESS-0123,Stress Product 0123,Grains,FreshFoods Wholesale,Unit,173,158,183,15,50,100
+STRESS-0124,Stress Product 0124,Spices,Metro Beverages Co,Unit,174,159,184,20,50,100
+STRESS-0125,Stress Product 0125,Snacks,Apex Foods Supply,Unit,175,160,185,0,50,100
+STRESS-0126,Stress Product 0126,Dairy,FreshFoods Wholesale,Unit,176,161,186,5,50,100
+STRESS-0127,Stress Product 0127,Bakery,Metro Beverages Co,Unit,177,162,187,10,50,100
+STRESS-0128,Stress Product 0128,Household,Apex Foods Supply,Unit,178,163,188,15,50,100
+STRESS-0129,Stress Product 0129,Beverages,FreshFoods Wholesale,Unit,179,164,189,20,50,100
+STRESS-0130,Stress Product 0130,Edible Oils,Metro Beverages Co,Unit,180,165,190,0,50,100
+STRESS-0131,Stress Product 0131,Grains,Apex Foods Supply,Unit,181,166,191,5,50,100
+STRESS-0132,Stress Product 0132,Spices,FreshFoods Wholesale,Unit,182,167,192,10,50,100
+STRESS-0133,Stress Product 0133,Snacks,Metro Beverages Co,Unit,183,168,193,15,50,100
+STRESS-0134,Stress Product 0134,Dairy,Apex Foods Supply,Unit,184,169,194,20,50,100
+STRESS-0135,Stress Product 0135,Bakery,FreshFoods Wholesale,Unit,185,170,195,0,50,100
+STRESS-0136,Stress Product 0136,Household,Metro Beverages Co,Unit,186,171,196,5,50,100
+STRESS-0137,Stress Product 0137,Beverages,Apex Foods Supply,Unit,187,172,197,10,50,100
+STRESS-0138,Stress Product 0138,Edible Oils,FreshFoods Wholesale,Unit,188,173,198,15,50,100
+STRESS-0139,Stress Product 0139,Grains,Metro Beverages Co,Unit,189,174,199,20,50,100
+STRESS-0140,Stress Product 0140,Spices,Apex Foods Supply,Unit,190,175,200,0,50,100
+STRESS-0141,Stress Product 0141,Snacks,FreshFoods Wholesale,Unit,191,176,201,5,50,100
+STRESS-0142,Stress Product 0142,Dairy,Metro Beverages Co,Unit,192,177,202,10,50,100
+STRESS-0143,Stress Product 0143,Bakery,Apex Foods Supply,Unit,193,178,203,15,50,100
+STRESS-0144,Stress Product 0144,Household,FreshFoods Wholesale,Unit,194,179,204,20,50,100
+STRESS-0145,Stress Product 0145,Beverages,Metro Beverages Co,Unit,195,180,205,0,50,100
+STRESS-0146,Stress Product 0146,Edible Oils,Apex Foods Supply,Unit,196,181,206,5,50,100
+STRESS-0147,Stress Product 0147,Grains,FreshFoods Wholesale,Unit,197,182,207,10,50,100
+STRESS-0148,Stress Product 0148,Spices,Metro Beverages Co,Unit,198,183,208,15,50,100
+STRESS-0149,Stress Product 0149,Snacks,Apex Foods Supply,Unit,199,184,209,20,50,100
+STRESS-0150,Stress Product 0150,Dairy,FreshFoods Wholesale,Unit,200,185,210,0,50,100
+STRESS-0151,Stress Product 0151,Bakery,Metro Beverages Co,Unit,201,186,211,5,50,100
+STRESS-0152,Stress Product 0152,Household,Apex Foods Supply,Unit,202,187,212,10,50,100
+STRESS-0153,Stress Product 0153,Beverages,FreshFoods Wholesale,Unit,203,188,213,15,50,100
+STRESS-0154,Stress Product 0154,Edible Oils,Metro Beverages Co,Unit,204,189,214,20,50,100
+STRESS-0155,Stress Product 0155,Grains,Apex Foods Supply,Unit,205,190,215,0,50,100
+STRESS-0156,Stress Product 0156,Spices,FreshFoods Wholesale,Unit,206,191,216,5,50,100
+STRESS-0157,Stress Product 0157,Snacks,Metro Beverages Co,Unit,207,192,217,10,50,100
+STRESS-0158,Stress Product 0158,Dairy,Apex Foods Supply,Unit,208,193,218,15,50,100
+STRESS-0159,Stress Product 0159,Bakery,FreshFoods Wholesale,Unit,209,194,219,20,50,100
+STRESS-0160,Stress Product 0160,Household,Metro Beverages Co,Unit,210,195,220,0,50,100
+STRESS-0161,Stress Product 0161,Beverages,Apex Foods Supply,Unit,211,196,221,5,50,100
+STRESS-0162,Stress Product 0162,Edible Oils,FreshFoods Wholesale,Unit,212,197,222,10,50,100
+STRESS-0163,Stress Product 0163,Grains,Metro Beverages Co,Unit,213,198,223,15,50,100
+STRESS-0164,Stress Product 0164,Spices,Apex Foods Supply,Unit,214,199,224,20,50,100
+STRESS-0165,Stress Product 0165,Snacks,FreshFoods Wholesale,Unit,215,200,225,0,50,100
+STRESS-0166,Stress Product 0166,Dairy,Metro Beverages Co,Unit,216,201,226,5,50,100
+STRESS-0167,Stress Product 0167,Bakery,Apex Foods Supply,Unit,217,202,227,10,50,100
+STRESS-0168,Stress Product 0168,Household,FreshFoods Wholesale,Unit,218,203,228,15,50,100
+STRESS-0169,Stress Product 0169,Beverages,Metro Beverages Co,Unit,219,204,229,20,50,100
+STRESS-0170,Stress Product 0170,Edible Oils,Apex Foods Supply,Unit,220,205,230,0,50,100
+STRESS-0171,Stress Product 0171,Grains,FreshFoods Wholesale,Unit,221,206,231,5,50,100
+STRESS-0172,Stress Product 0172,Spices,Metro Beverages Co,Unit,222,207,232,10,50,100
+STRESS-0173,Stress Product 0173,Snacks,Apex Foods Supply,Unit,223,208,233,15,50,100
+STRESS-0174,Stress Product 0174,Dairy,FreshFoods Wholesale,Unit,224,209,234,20,50,100
+STRESS-0175,Stress Product 0175,Bakery,Metro Beverages Co,Unit,225,210,235,0,50,100
+STRESS-0176,Stress Product 0176,Household,Apex Foods Supply,Unit,226,211,236,5,50,100
+STRESS-0177,Stress Product 0177,Beverages,FreshFoods Wholesale,Unit,227,212,237,10,50,100
+STRESS-0178,Stress Product 0178,Edible Oils,Metro Beverages Co,Unit,228,213,238,15,50,100
+STRESS-0179,Stress Product 0179,Grains,Apex Foods Supply,Unit,229,214,239,20,50,100
+STRESS-0180,Stress Product 0180,Spices,FreshFoods Wholesale,Unit,230,215,240,0,50,100
+STRESS-0181,Stress Product 0181,Snacks,Metro Beverages Co,Unit,231,216,241,5,50,100
+STRESS-0182,Stress Product 0182,Dairy,Apex Foods Supply,Unit,232,217,242,10,50,100
+STRESS-0183,Stress Product 0183,Bakery,FreshFoods Wholesale,Unit,233,218,243,15,50,100
+STRESS-0184,Stress Product 0184,Household,Metro Beverages Co,Unit,234,219,244,20,50,100
+STRESS-0185,Stress Product 0185,Beverages,Apex Foods Supply,Unit,235,220,245,0,50,100
+STRESS-0186,Stress Product 0186,Edible Oils,FreshFoods Wholesale,Unit,236,221,246,5,50,100
+STRESS-0187,Stress Product 0187,Grains,Metro Beverages Co,Unit,237,222,247,10,50,100
+STRESS-0188,Stress Product 0188,Spices,Apex Foods Supply,Unit,238,223,248,15,50,100
+STRESS-0189,Stress Product 0189,Snacks,FreshFoods Wholesale,Unit,239,224,249,20,50,100
+STRESS-0190,Stress Product 0190,Dairy,Metro Beverages Co,Unit,240,225,250,0,50,100
+STRESS-0191,Stress Product 0191,Bakery,Apex Foods Supply,Unit,241,226,251,5,50,100
+STRESS-0192,Stress Product 0192,Household,FreshFoods Wholesale,Unit,242,227,252,10,50,100
+STRESS-0193,Stress Product 0193,Beverages,Metro Beverages Co,Unit,243,228,253,15,50,100
+STRESS-0194,Stress Product 0194,Edible Oils,Apex Foods Supply,Unit,244,229,254,20,50,100
+STRESS-0195,Stress Product 0195,Grains,FreshFoods Wholesale,Unit,245,230,255,0,50,100
+STRESS-0196,Stress Product 0196,Spices,Metro Beverages Co,Unit,246,231,256,5,50,100
+STRESS-0197,Stress Product 0197,Snacks,Apex Foods Supply,Unit,247,232,257,10,50,100
+STRESS-0198,Stress Product 0198,Dairy,FreshFoods Wholesale,Unit,248,233,258,15,50,100
+STRESS-0199,Stress Product 0199,Bakery,Metro Beverages Co,Unit,249,234,259,20,50,100
+STRESS-0200,Stress Product 0200,Household,Apex Foods Supply,Unit,250,235,260,0,50,100
+STRESS-0201,Stress Product 0201,Beverages,FreshFoods Wholesale,Unit,251,236,261,5,50,100
+STRESS-0202,Stress Product 0202,Edible Oils,Metro Beverages Co,Unit,252,237,262,10,50,100
+STRESS-0203,Stress Product 0203,Grains,Apex Foods Supply,Unit,253,238,263,15,50,100
+STRESS-0204,Stress Product 0204,Spices,FreshFoods Wholesale,Unit,254,239,264,20,50,100
+STRESS-0205,Stress Product 0205,Snacks,Metro Beverages Co,Unit,255,240,265,0,50,100
+STRESS-0206,Stress Product 0206,Dairy,Apex Foods Supply,Unit,256,241,266,5,50,100
+STRESS-0207,Stress Product 0207,Bakery,FreshFoods Wholesale,Unit,257,242,267,10,50,100
+STRESS-0208,Stress Product 0208,Household,Metro Beverages Co,Unit,258,243,268,15,50,100
+STRESS-0209,Stress Product 0209,Beverages,Apex Foods Supply,Unit,259,244,269,20,50,100
+STRESS-0210,Stress Product 0210,Edible Oils,FreshFoods Wholesale,Unit,260,245,270,0,50,100
+STRESS-0211,Stress Product 0211,Grains,Metro Beverages Co,Unit,261,246,271,5,50,100
+STRESS-0212,Stress Product 0212,Spices,Apex Foods Supply,Unit,262,247,272,10,50,100
+STRESS-0213,Stress Product 0213,Snacks,FreshFoods Wholesale,Unit,263,248,273,15,50,100
+STRESS-0214,Stress Product 0214,Dairy,Metro Beverages Co,Unit,264,249,274,20,50,100
+STRESS-0215,Stress Product 0215,Bakery,Apex Foods Supply,Unit,265,250,275,0,50,100
+STRESS-0216,Stress Product 0216,Household,FreshFoods Wholesale,Unit,266,251,276,5,50,100
+STRESS-0217,Stress Product 0217,Beverages,Metro Beverages Co,Unit,267,252,277,10,50,100
+STRESS-0218,Stress Product 0218,Edible Oils,Apex Foods Supply,Unit,268,253,278,15,50,100
+STRESS-0219,Stress Product 0219,Grains,FreshFoods Wholesale,Unit,269,254,279,20,50,100
+STRESS-0220,Stress Product 0220,Spices,Metro Beverages Co,Unit,270,255,280,0,50,100
+STRESS-0221,Stress Product 0221,Snacks,Apex Foods Supply,Unit,271,256,281,5,50,100
+STRESS-0222,Stress Product 0222,Dairy,FreshFoods Wholesale,Unit,272,257,282,10,50,100
+STRESS-0223,Stress Product 0223,Bakery,Metro Beverages Co,Unit,273,258,283,15,50,100
+STRESS-0224,Stress Product 0224,Household,Apex Foods Supply,Unit,274,259,284,20,50,100
+STRESS-0225,Stress Product 0225,Beverages,FreshFoods Wholesale,Unit,275,260,285,0,50,100
+STRESS-0226,Stress Product 0226,Edible Oils,Metro Beverages Co,Unit,276,261,286,5,50,100
+STRESS-0227,Stress Product 0227,Grains,Apex Foods Supply,Unit,277,262,287,10,50,100
+STRESS-0228,Stress Product 0228,Spices,FreshFoods Wholesale,Unit,278,263,288,15,50,100
+STRESS-0229,Stress Product 0229,Snacks,Metro Beverages Co,Unit,279,264,289,20,50,100
+STRESS-0230,Stress Product 0230,Dairy,Apex Foods Supply,Unit,280,265,290,0,50,100
+STRESS-0231,Stress Product 0231,Bakery,FreshFoods Wholesale,Unit,281,266,291,5,50,100
+STRESS-0232,Stress Product 0232,Household,Metro Beverages Co,Unit,282,267,292,10,50,100
+STRESS-0233,Stress Product 0233,Beverages,Apex Foods Supply,Unit,283,268,293,15,50,100
+STRESS-0234,Stress Product 0234,Edible Oils,FreshFoods Wholesale,Unit,284,269,294,20,50,100
+STRESS-0235,Stress Product 0235,Grains,Metro Beverages Co,Unit,285,270,295,0,50,100
+STRESS-0236,Stress Product 0236,Spices,Apex Foods Supply,Unit,286,271,296,5,50,100
+STRESS-0237,Stress Product 0237,Snacks,FreshFoods Wholesale,Unit,287,272,297,10,50,100
+STRESS-0238,Stress Product 0238,Dairy,Metro Beverages Co,Unit,288,273,298,15,50,100
+STRESS-0239,Stress Product 0239,Bakery,Apex Foods Supply,Unit,289,274,299,20,50,100
+STRESS-0240,Stress Product 0240,Household,FreshFoods Wholesale,Unit,290,275,300,0,50,100
+STRESS-0241,Stress Product 0241,Beverages,Metro Beverages Co,Unit,291,276,301,5,50,100
+STRESS-0242,Stress Product 0242,Edible Oils,Apex Foods Supply,Unit,292,277,302,10,50,100
+STRESS-0243,Stress Product 0243,Grains,FreshFoods Wholesale,Unit,293,278,303,15,50,100
+STRESS-0244,Stress Product 0244,Spices,Metro Beverages Co,Unit,294,279,304,20,50,100
+STRESS-0245,Stress Product 0245,Snacks,Apex Foods Supply,Unit,295,280,305,0,50,100
+STRESS-0246,Stress Product 0246,Dairy,FreshFoods Wholesale,Unit,296,281,306,5,50,100
+STRESS-0247,Stress Product 0247,Bakery,Metro Beverages Co,Unit,297,282,307,10,50,100
+STRESS-0248,Stress Product 0248,Household,Apex Foods Supply,Unit,298,283,308,15,50,100
+STRESS-0249,Stress Product 0249,Beverages,FreshFoods Wholesale,Unit,299,284,309,20,50,100
+STRESS-0250,Stress Product 0250,Edible Oils,Metro Beverages Co,Unit,300,285,310,0,50,100
+STRESS-0251,Stress Product 0251,Grains,Apex Foods Supply,Unit,301,286,311,5,50,100
+STRESS-0252,Stress Product 0252,Spices,FreshFoods Wholesale,Unit,302,287,312,10,50,100
+STRESS-0253,Stress Product 0253,Snacks,Metro Beverages Co,Unit,303,288,313,15,50,100
+STRESS-0254,Stress Product 0254,Dairy,Apex Foods Supply,Unit,304,289,314,20,50,100
+STRESS-0255,Stress Product 0255,Bakery,FreshFoods Wholesale,Unit,305,290,315,0,50,100
+STRESS-0256,Stress Product 0256,Household,Metro Beverages Co,Unit,306,291,316,5,50,100
+STRESS-0257,Stress Product 0257,Beverages,Apex Foods Supply,Unit,307,292,317,10,50,100
+STRESS-0258,Stress Product 0258,Edible Oils,FreshFoods Wholesale,Unit,308,293,318,15,50,100
+STRESS-0259,Stress Product 0259,Grains,Metro Beverages Co,Unit,309,294,319,20,50,100
+STRESS-0260,Stress Product 0260,Spices,Apex Foods Supply,Unit,310,295,320,0,50,100
+STRESS-0261,Stress Product 0261,Snacks,FreshFoods Wholesale,Unit,311,296,321,5,50,100
+STRESS-0262,Stress Product 0262,Dairy,Metro Beverages Co,Unit,312,297,322,10,50,100
+STRESS-0263,Stress Product 0263,Bakery,Apex Foods Supply,Unit,313,298,323,15,50,100
+STRESS-0264,Stress Product 0264,Household,FreshFoods Wholesale,Unit,314,299,324,20,50,100
+STRESS-0265,Stress Product 0265,Beverages,Metro Beverages Co,Unit,315,300,325,0,50,100
+STRESS-0266,Stress Product 0266,Edible Oils,Apex Foods Supply,Unit,316,301,326,5,50,100
+STRESS-0267,Stress Product 0267,Grains,FreshFoods Wholesale,Unit,317,302,327,10,50,100
+STRESS-0268,Stress Product 0268,Spices,Metro Beverages Co,Unit,318,303,328,15,50,100
+STRESS-0269,Stress Product 0269,Snacks,Apex Foods Supply,Unit,319,304,329,20,50,100
+STRESS-0270,Stress Product 0270,Dairy,FreshFoods Wholesale,Unit,320,305,330,0,50,100
+STRESS-0271,Stress Product 0271,Bakery,Metro Beverages Co,Unit,321,306,331,5,50,100
+STRESS-0272,Stress Product 0272,Household,Apex Foods Supply,Unit,322,307,332,10,50,100
+STRESS-0273,Stress Product 0273,Beverages,FreshFoods Wholesale,Unit,323,308,333,15,50,100
+STRESS-0274,Stress Product 0274,Edible Oils,Metro Beverages Co,Unit,324,309,334,20,50,100
+STRESS-0275,Stress Product 0275,Grains,Apex Foods Supply,Unit,325,310,335,0,50,100
+STRESS-0276,Stress Product 0276,Spices,FreshFoods Wholesale,Unit,326,311,336,5,50,100
+STRESS-0277,Stress Product 0277,Snacks,Metro Beverages Co,Unit,327,312,337,10,50,100
+STRESS-0278,Stress Product 0278,Dairy,Apex Foods Supply,Unit,328,313,338,15,50,100
+STRESS-0279,Stress Product 0279,Bakery,FreshFoods Wholesale,Unit,329,314,339,20,50,100
+STRESS-0280,Stress Product 0280,Household,Metro Beverages Co,Unit,330,315,340,0,50,100
+STRESS-0281,Stress Product 0281,Beverages,Apex Foods Supply,Unit,331,316,341,5,50,100
+STRESS-0282,Stress Product 0282,Edible Oils,FreshFoods Wholesale,Unit,332,317,342,10,50,100
+STRESS-0283,Stress Product 0283,Grains,Metro Beverages Co,Unit,333,318,343,15,50,100
+STRESS-0284,Stress Product 0284,Spices,Apex Foods Supply,Unit,334,319,344,20,50,100
+STRESS-0285,Stress Product 0285,Snacks,FreshFoods Wholesale,Unit,335,320,345,0,50,100
+STRESS-0286,Stress Product 0286,Dairy,Metro Beverages Co,Unit,336,321,346,5,50,100
+STRESS-0287,Stress Product 0287,Bakery,Apex Foods Supply,Unit,337,322,347,10,50,100
+STRESS-0288,Stress Product 0288,Household,FreshFoods Wholesale,Unit,338,323,348,15,50,100
+STRESS-0289,Stress Product 0289,Beverages,Metro Beverages Co,Unit,339,324,349,20,50,100
+STRESS-0290,Stress Product 0290,Edible Oils,Apex Foods Supply,Unit,340,325,350,0,50,100
+STRESS-0291,Stress Product 0291,Grains,FreshFoods Wholesale,Unit,341,326,351,5,50,100
+STRESS-0292,Stress Product 0292,Spices,Metro Beverages Co,Unit,342,327,352,10,50,100
+STRESS-0293,Stress Product 0293,Snacks,Apex Foods Supply,Unit,343,328,353,15,50,100
+STRESS-0294,Stress Product 0294,Dairy,FreshFoods Wholesale,Unit,344,329,354,20,50,100
+STRESS-0295,Stress Product 0295,Bakery,Metro Beverages Co,Unit,345,330,355,0,50,100
+STRESS-0296,Stress Product 0296,Household,Apex Foods Supply,Unit,346,331,356,5,50,100
+STRESS-0297,Stress Product 0297,Beverages,FreshFoods Wholesale,Unit,347,332,357,10,50,100
+STRESS-0298,Stress Product 0298,Edible Oils,Metro Beverages Co,Unit,348,333,358,15,50,100
+STRESS-0299,Stress Product 0299,Grains,Apex Foods Supply,Unit,349,334,359,20,50,100
+STRESS-0300,Stress Product 0300,Spices,FreshFoods Wholesale,Unit,350,335,360,0,50,100
+STRESS-0301,Stress Product 0301,Snacks,Metro Beverages Co,Unit,351,336,361,5,50,100
+STRESS-0302,Stress Product 0302,Dairy,Apex Foods Supply,Unit,352,337,362,10,50,100
+STRESS-0303,Stress Product 0303,Bakery,FreshFoods Wholesale,Unit,353,338,363,15,50,100
+STRESS-0304,Stress Product 0304,Household,Metro Beverages Co,Unit,354,339,364,20,50,100
+STRESS-0305,Stress Product 0305,Beverages,Apex Foods Supply,Unit,355,340,365,0,50,100
+STRESS-0306,Stress Product 0306,Edible Oils,FreshFoods Wholesale,Unit,356,341,366,5,50,100
+STRESS-0307,Stress Product 0307,Grains,Metro Beverages Co,Unit,357,342,367,10,50,100
+STRESS-0308,Stress Product 0308,Spices,Apex Foods Supply,Unit,358,343,368,15,50,100
+STRESS-0309,Stress Product 0309,Snacks,FreshFoods Wholesale,Unit,359,344,369,20,50,100
+STRESS-0310,Stress Product 0310,Dairy,Metro Beverages Co,Unit,360,345,370,0,50,100
+STRESS-0311,Stress Product 0311,Bakery,Apex Foods Supply,Unit,361,346,371,5,50,100
+STRESS-0312,Stress Product 0312,Household,FreshFoods Wholesale,Unit,362,347,372,10,50,100
+STRESS-0313,Stress Product 0313,Beverages,Metro Beverages Co,Unit,363,348,373,15,50,100
+STRESS-0314,Stress Product 0314,Edible Oils,Apex Foods Supply,Unit,364,349,374,20,50,100
+STRESS-0315,Stress Product 0315,Grains,FreshFoods Wholesale,Unit,365,350,375,0,50,100
+STRESS-0316,Stress Product 0316,Spices,Metro Beverages Co,Unit,366,351,376,5,50,100
+STRESS-0317,Stress Product 0317,Snacks,Apex Foods Supply,Unit,367,352,377,10,50,100
+STRESS-0318,Stress Product 0318,Dairy,FreshFoods Wholesale,Unit,368,353,378,15,50,100
+STRESS-0319,Stress Product 0319,Bakery,Metro Beverages Co,Unit,369,354,379,20,50,100
+STRESS-0320,Stress Product 0320,Household,Apex Foods Supply,Unit,370,355,380,0,50,100
+STRESS-0321,Stress Product 0321,Beverages,FreshFoods Wholesale,Unit,371,356,381,5,50,100
+STRESS-0322,Stress Product 0322,Edible Oils,Metro Beverages Co,Unit,372,357,382,10,50,100
+STRESS-0323,Stress Product 0323,Grains,Apex Foods Supply,Unit,373,358,383,15,50,100
+STRESS-0324,Stress Product 0324,Spices,FreshFoods Wholesale,Unit,374,359,384,20,50,100
+STRESS-0325,Stress Product 0325,Snacks,Metro Beverages Co,Unit,375,360,385,0,50,100
+STRESS-0326,Stress Product 0326,Dairy,Apex Foods Supply,Unit,376,361,386,5,50,100
+STRESS-0327,Stress Product 0327,Bakery,FreshFoods Wholesale,Unit,377,362,387,10,50,100
+STRESS-0328,Stress Product 0328,Household,Metro Beverages Co,Unit,378,363,388,15,50,100
+STRESS-0329,Stress Product 0329,Beverages,Apex Foods Supply,Unit,379,364,389,20,50,100
+STRESS-0330,Stress Product 0330,Edible Oils,FreshFoods Wholesale,Unit,380,365,390,0,50,100
+STRESS-0331,Stress Product 0331,Grains,Metro Beverages Co,Unit,381,366,391,5,50,100
+STRESS-0332,Stress Product 0332,Spices,Apex Foods Supply,Unit,382,367,392,10,50,100
+STRESS-0333,Stress Product 0333,Snacks,FreshFoods Wholesale,Unit,383,368,393,15,50,100
+STRESS-0334,Stress Product 0334,Dairy,Metro Beverages Co,Unit,384,369,394,20,50,100
+STRESS-0335,Stress Product 0335,Bakery,Apex Foods Supply,Unit,385,370,395,0,50,100
+STRESS-0336,Stress Product 0336,Household,FreshFoods Wholesale,Unit,386,371,396,5,50,100
+STRESS-0337,Stress Product 0337,Beverages,Metro Beverages Co,Unit,387,372,397,10,50,100
+STRESS-0338,Stress Product 0338,Edible Oils,Apex Foods Supply,Unit,388,373,398,15,50,100
+STRESS-0339,Stress Product 0339,Grains,FreshFoods Wholesale,Unit,389,374,399,20,50,100
+STRESS-0340,Stress Product 0340,Spices,Metro Beverages Co,Unit,390,375,400,0,50,100
+STRESS-0341,Stress Product 0341,Snacks,Apex Foods Supply,Unit,391,376,401,5,50,100
+STRESS-0342,Stress Product 0342,Dairy,FreshFoods Wholesale,Unit,392,377,402,10,50,100
+STRESS-0343,Stress Product 0343,Bakery,Metro Beverages Co,Unit,393,378,403,15,50,100
+STRESS-0344,Stress Product 0344,Household,Apex Foods Supply,Unit,394,379,404,20,50,100
+STRESS-0345,Stress Product 0345,Beverages,FreshFoods Wholesale,Unit,395,380,405,0,50,100
+STRESS-0346,Stress Product 0346,Edible Oils,Metro Beverages Co,Unit,396,381,406,5,50,100
+STRESS-0347,Stress Product 0347,Grains,Apex Foods Supply,Unit,397,382,407,10,50,100
+STRESS-0348,Stress Product 0348,Spices,FreshFoods Wholesale,Unit,398,383,408,15,50,100
+STRESS-0349,Stress Product 0349,Snacks,Metro Beverages Co,Unit,399,384,409,20,50,100
+STRESS-0350,Stress Product 0350,Dairy,Apex Foods Supply,Unit,400,385,410,0,50,100
+STRESS-0351,Stress Product 0351,Bakery,FreshFoods Wholesale,Unit,401,386,411,5,50,100
+STRESS-0352,Stress Product 0352,Household,Metro Beverages Co,Unit,402,387,412,10,50,100
+STRESS-0353,Stress Product 0353,Beverages,Apex Foods Supply,Unit,403,388,413,15,50,100
+STRESS-0354,Stress Product 0354,Edible Oils,FreshFoods Wholesale,Unit,404,389,414,20,50,100
+STRESS-0355,Stress Product 0355,Grains,Metro Beverages Co,Unit,405,390,415,0,50,100
+STRESS-0356,Stress Product 0356,Spices,Apex Foods Supply,Unit,406,391,416,5,50,100
+STRESS-0357,Stress Product 0357,Snacks,FreshFoods Wholesale,Unit,407,392,417,10,50,100
+STRESS-0358,Stress Product 0358,Dairy,Metro Beverages Co,Unit,408,393,418,15,50,100
+STRESS-0359,Stress Product 0359,Bakery,Apex Foods Supply,Unit,409,394,419,20,50,100
+STRESS-0360,Stress Product 0360,Household,FreshFoods Wholesale,Unit,410,395,420,0,50,100
+STRESS-0361,Stress Product 0361,Beverages,Metro Beverages Co,Unit,411,396,421,5,50,100
+STRESS-0362,Stress Product 0362,Edible Oils,Apex Foods Supply,Unit,412,397,422,10,50,100
+STRESS-0363,Stress Product 0363,Grains,FreshFoods Wholesale,Unit,413,398,423,15,50,100
+STRESS-0364,Stress Product 0364,Spices,Metro Beverages Co,Unit,414,399,424,20,50,100
+STRESS-0365,Stress Product 0365,Snacks,Apex Foods Supply,Unit,415,400,425,0,50,100
+STRESS-0366,Stress Product 0366,Dairy,FreshFoods Wholesale,Unit,416,401,426,5,50,100
+STRESS-0367,Stress Product 0367,Bakery,Metro Beverages Co,Unit,417,402,427,10,50,100
+STRESS-0368,Stress Product 0368,Household,Apex Foods Supply,Unit,418,403,428,15,50,100
+STRESS-0369,Stress Product 0369,Beverages,FreshFoods Wholesale,Unit,419,404,429,20,50,100
+STRESS-0370,Stress Product 0370,Edible Oils,Metro Beverages Co,Unit,420,405,430,0,50,100
+STRESS-0371,Stress Product 0371,Grains,Apex Foods Supply,Unit,421,406,431,5,50,100
+STRESS-0372,Stress Product 0372,Spices,FreshFoods Wholesale,Unit,422,407,432,10,50,100
+STRESS-0373,Stress Product 0373,Snacks,Metro Beverages Co,Unit,423,408,433,15,50,100
+STRESS-0374,Stress Product 0374,Dairy,Apex Foods Supply,Unit,424,409,434,20,50,100
+STRESS-0375,Stress Product 0375,Bakery,FreshFoods Wholesale,Unit,425,410,435,0,50,100
+STRESS-0376,Stress Product 0376,Household,Metro Beverages Co,Unit,426,411,436,5,50,100
+STRESS-0377,Stress Product 0377,Beverages,Apex Foods Supply,Unit,427,412,437,10,50,100
+STRESS-0378,Stress Product 0378,Edible Oils,FreshFoods Wholesale,Unit,428,413,438,15,50,100
+STRESS-0379,Stress Product 0379,Grains,Metro Beverages Co,Unit,429,414,439,20,50,100
+STRESS-0380,Stress Product 0380,Spices,Apex Foods Supply,Unit,430,415,440,0,50,100
+STRESS-0381,Stress Product 0381,Snacks,FreshFoods Wholesale,Unit,431,416,441,5,50,100
+STRESS-0382,Stress Product 0382,Dairy,Metro Beverages Co,Unit,432,417,442,10,50,100
+STRESS-0383,Stress Product 0383,Bakery,Apex Foods Supply,Unit,433,418,443,15,50,100
+STRESS-0384,Stress Product 0384,Household,FreshFoods Wholesale,Unit,434,419,444,20,50,100
+STRESS-0385,Stress Product 0385,Beverages,Metro Beverages Co,Unit,435,420,445,0,50,100
+STRESS-0386,Stress Product 0386,Edible Oils,Apex Foods Supply,Unit,436,421,446,5,50,100
+STRESS-0387,Stress Product 0387,Grains,FreshFoods Wholesale,Unit,437,422,447,10,50,100
+STRESS-0388,Stress Product 0388,Spices,Metro Beverages Co,Unit,438,423,448,15,50,100
+STRESS-0389,Stress Product 0389,Snacks,Apex Foods Supply,Unit,439,424,449,20,50,100
+STRESS-0390,Stress Product 0390,Dairy,FreshFoods Wholesale,Unit,440,425,450,0,50,100
+STRESS-0391,Stress Product 0391,Bakery,Metro Beverages Co,Unit,441,426,451,5,50,100
+STRESS-0392,Stress Product 0392,Household,Apex Foods Supply,Unit,442,427,452,10,50,100
+STRESS-0393,Stress Product 0393,Beverages,FreshFoods Wholesale,Unit,443,428,453,15,50,100
+STRESS-0394,Stress Product 0394,Edible Oils,Metro Beverages Co,Unit,444,429,454,20,50,100
+STRESS-0395,Stress Product 0395,Grains,Apex Foods Supply,Unit,445,430,455,0,50,100
+STRESS-0396,Stress Product 0396,Spices,FreshFoods Wholesale,Unit,446,431,456,5,50,100
+STRESS-0397,Stress Product 0397,Snacks,Metro Beverages Co,Unit,447,432,457,10,50,100
+STRESS-0398,Stress Product 0398,Dairy,Apex Foods Supply,Unit,448,433,458,15,50,100
+STRESS-0399,Stress Product 0399,Bakery,FreshFoods Wholesale,Unit,449,434,459,20,50,100
+STRESS-0400,Stress Product 0400,Household,Metro Beverages Co,Unit,450,435,460,0,50,100
+STRESS-0401,Stress Product 0401,Beverages,Apex Foods Supply,Unit,451,436,461,5,50,100
+STRESS-0402,Stress Product 0402,Edible Oils,FreshFoods Wholesale,Unit,452,437,462,10,50,100
+STRESS-0403,Stress Product 0403,Grains,Metro Beverages Co,Unit,453,438,463,15,50,100
+STRESS-0404,Stress Product 0404,Spices,Apex Foods Supply,Unit,454,439,464,20,50,100
+STRESS-0405,Stress Product 0405,Snacks,FreshFoods Wholesale,Unit,455,440,465,0,50,100
+STRESS-0406,Stress Product 0406,Dairy,Metro Beverages Co,Unit,456,441,466,5,50,100
+STRESS-0407,Stress Product 0407,Bakery,Apex Foods Supply,Unit,457,442,467,10,50,100
+STRESS-0408,Stress Product 0408,Household,FreshFoods Wholesale,Unit,458,443,468,15,50,100
+STRESS-0409,Stress Product 0409,Beverages,Metro Beverages Co,Unit,459,444,469,20,50,100
+STRESS-0410,Stress Product 0410,Edible Oils,Apex Foods Supply,Unit,460,445,470,0,50,100
+STRESS-0411,Stress Product 0411,Grains,FreshFoods Wholesale,Unit,461,446,471,5,50,100
+STRESS-0412,Stress Product 0412,Spices,Metro Beverages Co,Unit,462,447,472,10,50,100
+STRESS-0413,Stress Product 0413,Snacks,Apex Foods Supply,Unit,463,448,473,15,50,100
+STRESS-0414,Stress Product 0414,Dairy,FreshFoods Wholesale,Unit,464,449,474,20,50,100
+STRESS-0415,Stress Product 0415,Bakery,Metro Beverages Co,Unit,465,450,475,0,50,100
+STRESS-0416,Stress Product 0416,Household,Apex Foods Supply,Unit,466,451,476,5,50,100
+STRESS-0417,Stress Product 0417,Beverages,FreshFoods Wholesale,Unit,467,452,477,10,50,100
+STRESS-0418,Stress Product 0418,Edible Oils,Metro Beverages Co,Unit,468,453,478,15,50,100
+STRESS-0419,Stress Product 0419,Grains,Apex Foods Supply,Unit,469,454,479,20,50,100
+STRESS-0420,Stress Product 0420,Spices,FreshFoods Wholesale,Unit,470,455,480,0,50,100
+STRESS-0421,Stress Product 0421,Snacks,Metro Beverages Co,Unit,471,456,481,5,50,100
+STRESS-0422,Stress Product 0422,Dairy,Apex Foods Supply,Unit,472,457,482,10,50,100
+STRESS-0423,Stress Product 0423,Bakery,FreshFoods Wholesale,Unit,473,458,483,15,50,100
+STRESS-0424,Stress Product 0424,Household,Metro Beverages Co,Unit,474,459,484,20,50,100
+STRESS-0425,Stress Product 0425,Beverages,Apex Foods Supply,Unit,475,460,485,0,50,100
+STRESS-0426,Stress Product 0426,Edible Oils,FreshFoods Wholesale,Unit,476,461,486,5,50,100
+STRESS-0427,Stress Product 0427,Grains,Metro Beverages Co,Unit,477,462,487,10,50,100
+STRESS-0428,Stress Product 0428,Spices,Apex Foods Supply,Unit,478,463,488,15,50,100
+STRESS-0429,Stress Product 0429,Snacks,FreshFoods Wholesale,Unit,479,464,489,20,50,100
+STRESS-0430,Stress Product 0430,Dairy,Metro Beverages Co,Unit,480,465,490,0,50,100
+STRESS-0431,Stress Product 0431,Bakery,Apex Foods Supply,Unit,481,466,491,5,50,100
+STRESS-0432,Stress Product 0432,Household,FreshFoods Wholesale,Unit,482,467,492,10,50,100
+STRESS-0433,Stress Product 0433,Beverages,Metro Beverages Co,Unit,483,468,493,15,50,100
+STRESS-0434,Stress Product 0434,Edible Oils,Apex Foods Supply,Unit,484,469,494,20,50,100
+STRESS-0435,Stress Product 0435,Grains,FreshFoods Wholesale,Unit,485,470,495,0,50,100
+STRESS-0436,Stress Product 0436,Spices,Metro Beverages Co,Unit,486,471,496,5,50,100
+STRESS-0437,Stress Product 0437,Snacks,Apex Foods Supply,Unit,487,472,497,10,50,100
+STRESS-0438,Stress Product 0438,Dairy,FreshFoods Wholesale,Unit,488,473,498,15,50,100
+STRESS-0439,Stress Product 0439,Bakery,Metro Beverages Co,Unit,489,474,499,20,50,100
+STRESS-0440,Stress Product 0440,Household,Apex Foods Supply,Unit,490,475,500,0,50,100
+STRESS-0441,Stress Product 0441,Beverages,FreshFoods Wholesale,Unit,491,476,501,5,50,100
+STRESS-0442,Stress Product 0442,Edible Oils,Metro Beverages Co,Unit,492,477,502,10,50,100
+STRESS-0443,Stress Product 0443,Grains,Apex Foods Supply,Unit,493,478,503,15,50,100
+STRESS-0444,Stress Product 0444,Spices,FreshFoods Wholesale,Unit,494,479,504,20,50,100
+STRESS-0445,Stress Product 0445,Snacks,Metro Beverages Co,Unit,495,480,505,0,50,100
+STRESS-0446,Stress Product 0446,Dairy,Apex Foods Supply,Unit,496,481,506,5,50,100
+STRESS-0447,Stress Product 0447,Bakery,FreshFoods Wholesale,Unit,497,482,507,10,50,100
+STRESS-0448,Stress Product 0448,Household,Metro Beverages Co,Unit,498,483,508,15,50,100
+STRESS-0449,Stress Product 0449,Beverages,Apex Foods Supply,Unit,499,484,509,20,50,100
+STRESS-0450,Stress Product 0450,Edible Oils,FreshFoods Wholesale,Unit,500,485,510,0,50,100
+STRESS-0451,Stress Product 0451,Grains,Metro Beverages Co,Unit,501,486,511,5,50,100
+STRESS-0452,Stress Product 0452,Spices,Apex Foods Supply,Unit,502,487,512,10,50,100
+STRESS-0453,Stress Product 0453,Snacks,FreshFoods Wholesale,Unit,503,488,513,15,50,100
+STRESS-0454,Stress Product 0454,Dairy,Metro Beverages Co,Unit,504,489,514,20,50,100
+STRESS-0455,Stress Product 0455,Bakery,Apex Foods Supply,Unit,505,490,515,0,50,100
+STRESS-0456,Stress Product 0456,Household,FreshFoods Wholesale,Unit,506,491,516,5,50,100
+STRESS-0457,Stress Product 0457,Beverages,Metro Beverages Co,Unit,507,492,517,10,50,100
+STRESS-0458,Stress Product 0458,Edible Oils,Apex Foods Supply,Unit,508,493,518,15,50,100
+STRESS-0459,Stress Product 0459,Grains,FreshFoods Wholesale,Unit,509,494,519,20,50,100
+STRESS-0460,Stress Product 0460,Spices,Metro Beverages Co,Unit,510,495,520,0,50,100
+STRESS-0461,Stress Product 0461,Snacks,Apex Foods Supply,Unit,511,496,521,5,50,100
+STRESS-0462,Stress Product 0462,Dairy,FreshFoods Wholesale,Unit,512,497,522,10,50,100
+STRESS-0463,Stress Product 0463,Bakery,Metro Beverages Co,Unit,513,498,523,15,50,100
+STRESS-0464,Stress Product 0464,Household,Apex Foods Supply,Unit,514,499,524,20,50,100
+STRESS-0465,Stress Product 0465,Beverages,FreshFoods Wholesale,Unit,515,500,525,0,50,100
+STRESS-0466,Stress Product 0466,Edible Oils,Metro Beverages Co,Unit,516,501,526,5,50,100
+STRESS-0467,Stress Product 0467,Grains,Apex Foods Supply,Unit,517,502,527,10,50,100
+STRESS-0468,Stress Product 0468,Spices,FreshFoods Wholesale,Unit,518,503,528,15,50,100
+STRESS-0469,Stress Product 0469,Snacks,Metro Beverages Co,Unit,519,504,529,20,50,100
+STRESS-0470,Stress Product 0470,Dairy,Apex Foods Supply,Unit,520,505,530,0,50,100
+STRESS-0471,Stress Product 0471,Bakery,FreshFoods Wholesale,Unit,521,506,531,5,50,100
+STRESS-0472,Stress Product 0472,Household,Metro Beverages Co,Unit,522,507,532,10,50,100
+STRESS-0473,Stress Product 0473,Beverages,Apex Foods Supply,Unit,523,508,533,15,50,100
+STRESS-0474,Stress Product 0474,Edible Oils,FreshFoods Wholesale,Unit,524,509,534,20,50,100
+STRESS-0475,Stress Product 0475,Grains,Metro Beverages Co,Unit,525,510,535,0,50,100
+STRESS-0476,Stress Product 0476,Spices,Apex Foods Supply,Unit,526,511,536,5,50,100
+STRESS-0477,Stress Product 0477,Snacks,FreshFoods Wholesale,Unit,527,512,537,10,50,100
+STRESS-0478,Stress Product 0478,Dairy,Metro Beverages Co,Unit,528,513,538,15,50,100
+STRESS-0479,Stress Product 0479,Bakery,Apex Foods Supply,Unit,529,514,539,20,50,100
+STRESS-0480,Stress Product 0480,Household,FreshFoods Wholesale,Unit,530,515,540,0,50,100
+STRESS-0481,Stress Product 0481,Beverages,Metro Beverages Co,Unit,531,516,541,5,50,100
+STRESS-0482,Stress Product 0482,Edible Oils,Apex Foods Supply,Unit,532,517,542,10,50,100
+STRESS-0483,Stress Product 0483,Grains,FreshFoods Wholesale,Unit,533,518,543,15,50,100
+STRESS-0484,Stress Product 0484,Spices,Metro Beverages Co,Unit,534,519,544,20,50,100
+STRESS-0485,Stress Product 0485,Snacks,Apex Foods Supply,Unit,535,520,545,0,50,100
+STRESS-0486,Stress Product 0486,Dairy,FreshFoods Wholesale,Unit,536,521,546,5,50,100
+STRESS-0487,Stress Product 0487,Bakery,Metro Beverages Co,Unit,537,522,547,10,50,100
+STRESS-0488,Stress Product 0488,Household,Apex Foods Supply,Unit,538,523,548,15,50,100
+STRESS-0489,Stress Product 0489,Beverages,FreshFoods Wholesale,Unit,539,524,549,20,50,100
+STRESS-0490,Stress Product 0490,Edible Oils,Metro Beverages Co,Unit,540,525,550,0,50,100
+STRESS-0491,Stress Product 0491,Grains,Apex Foods Supply,Unit,541,526,551,5,50,100
+STRESS-0492,Stress Product 0492,Spices,FreshFoods Wholesale,Unit,542,527,552,10,50,100
+STRESS-0493,Stress Product 0493,Snacks,Metro Beverages Co,Unit,543,528,553,15,50,100
+STRESS-0494,Stress Product 0494,Dairy,Apex Foods Supply,Unit,544,529,554,20,50,100
+STRESS-0495,Stress Product 0495,Bakery,FreshFoods Wholesale,Unit,545,530,555,0,50,100
+STRESS-0496,Stress Product 0496,Household,Metro Beverages Co,Unit,546,531,556,5,50,100
+STRESS-0497,Stress Product 0497,Beverages,Apex Foods Supply,Unit,547,532,557,10,50,100
+STRESS-0498,Stress Product 0498,Edible Oils,FreshFoods Wholesale,Unit,548,533,558,15,50,100
+STRESS-0499,Stress Product 0499,Grains,Metro Beverages Co,Unit,549,534,559,20,50,100
+STRESS-0500,Stress Product 0500,Spices,Apex Foods Supply,Unit,550,535,560,0,50,100
+STRESS-0501,Stress Product 0501,Snacks,FreshFoods Wholesale,Unit,551,536,561,5,50,100
+STRESS-0502,Stress Product 0502,Dairy,Metro Beverages Co,Unit,552,537,562,10,50,100
+STRESS-0503,Stress Product 0503,Bakery,Apex Foods Supply,Unit,553,538,563,15,50,100
+STRESS-0504,Stress Product 0504,Household,FreshFoods Wholesale,Unit,554,539,564,20,50,100
+STRESS-0505,Stress Product 0505,Beverages,Metro Beverages Co,Unit,555,540,565,0,50,100
+STRESS-0506,Stress Product 0506,Edible Oils,Apex Foods Supply,Unit,556,541,566,5,50,100
+STRESS-0507,Stress Product 0507,Grains,FreshFoods Wholesale,Unit,557,542,567,10,50,100
+STRESS-0508,Stress Product 0508,Spices,Metro Beverages Co,Unit,558,543,568,15,50,100
+STRESS-0509,Stress Product 0509,Snacks,Apex Foods Supply,Unit,559,544,569,20,50,100
+STRESS-0510,Stress Product 0510,Dairy,FreshFoods Wholesale,Unit,560,545,570,0,50,100
+STRESS-0511,Stress Product 0511,Bakery,Metro Beverages Co,Unit,561,546,571,5,50,100
+STRESS-0512,Stress Product 0512,Household,Apex Foods Supply,Unit,562,547,572,10,50,100
+STRESS-0513,Stress Product 0513,Beverages,FreshFoods Wholesale,Unit,563,548,573,15,50,100
+STRESS-0514,Stress Product 0514,Edible Oils,Metro Beverages Co,Unit,564,549,574,20,50,100
+STRESS-0515,Stress Product 0515,Grains,Apex Foods Supply,Unit,565,550,575,0,50,100
+STRESS-0516,Stress Product 0516,Spices,FreshFoods Wholesale,Unit,566,551,576,5,50,100
+STRESS-0517,Stress Product 0517,Snacks,Metro Beverages Co,Unit,567,552,577,10,50,100
+STRESS-0518,Stress Product 0518,Dairy,Apex Foods Supply,Unit,568,553,578,15,50,100
+STRESS-0519,Stress Product 0519,Bakery,FreshFoods Wholesale,Unit,569,554,579,20,50,100
+STRESS-0520,Stress Product 0520,Household,Metro Beverages Co,Unit,570,555,580,0,50,100
+STRESS-0521,Stress Product 0521,Beverages,Apex Foods Supply,Unit,571,556,581,5,50,100
+STRESS-0522,Stress Product 0522,Edible Oils,FreshFoods Wholesale,Unit,572,557,582,10,50,100
+STRESS-0523,Stress Product 0523,Grains,Metro Beverages Co,Unit,573,558,583,15,50,100
+STRESS-0524,Stress Product 0524,Spices,Apex Foods Supply,Unit,574,559,584,20,50,100
+STRESS-0525,Stress Product 0525,Snacks,FreshFoods Wholesale,Unit,575,560,585,0,50,100
+STRESS-0526,Stress Product 0526,Dairy,Metro Beverages Co,Unit,576,561,586,5,50,100
+STRESS-0527,Stress Product 0527,Bakery,Apex Foods Supply,Unit,577,562,587,10,50,100
+STRESS-0528,Stress Product 0528,Household,FreshFoods Wholesale,Unit,578,563,588,15,50,100
+STRESS-0529,Stress Product 0529,Beverages,Metro Beverages Co,Unit,579,564,589,20,50,100
+STRESS-0530,Stress Product 0530,Edible Oils,Apex Foods Supply,Unit,580,565,590,0,50,100
+STRESS-0531,Stress Product 0531,Grains,FreshFoods Wholesale,Unit,581,566,591,5,50,100
+STRESS-0532,Stress Product 0532,Spices,Metro Beverages Co,Unit,582,567,592,10,50,100
+STRESS-0533,Stress Product 0533,Snacks,Apex Foods Supply,Unit,583,568,593,15,50,100
+STRESS-0534,Stress Product 0534,Dairy,FreshFoods Wholesale,Unit,584,569,594,20,50,100
+STRESS-0535,Stress Product 0535,Bakery,Metro Beverages Co,Unit,585,570,595,0,50,100
+STRESS-0536,Stress Product 0536,Household,Apex Foods Supply,Unit,586,571,596,5,50,100
+STRESS-0537,Stress Product 0537,Beverages,FreshFoods Wholesale,Unit,587,572,597,10,50,100
+STRESS-0538,Stress Product 0538,Edible Oils,Metro Beverages Co,Unit,588,573,598,15,50,100
+STRESS-0539,Stress Product 0539,Grains,Apex Foods Supply,Unit,589,574,599,20,50,100
+STRESS-0540,Stress Product 0540,Spices,FreshFoods Wholesale,Unit,590,575,600,0,50,100
+STRESS-0541,Stress Product 0541,Snacks,Metro Beverages Co,Unit,591,576,601,5,50,100
+STRESS-0542,Stress Product 0542,Dairy,Apex Foods Supply,Unit,592,577,602,10,50,100
+STRESS-0543,Stress Product 0543,Bakery,FreshFoods Wholesale,Unit,593,578,603,15,50,100
+STRESS-0544,Stress Product 0544,Household,Metro Beverages Co,Unit,594,579,604,20,50,100
+STRESS-0545,Stress Product 0545,Beverages,Apex Foods Supply,Unit,595,580,605,0,50,100
+STRESS-0546,Stress Product 0546,Edible Oils,FreshFoods Wholesale,Unit,596,581,606,5,50,100
+STRESS-0547,Stress Product 0547,Grains,Metro Beverages Co,Unit,597,582,607,10,50,100
+STRESS-0548,Stress Product 0548,Spices,Apex Foods Supply,Unit,598,583,608,15,50,100
+STRESS-0549,Stress Product 0549,Snacks,FreshFoods Wholesale,Unit,599,584,609,20,50,100
+STRESS-0550,Stress Product 0550,Dairy,Metro Beverages Co,Unit,600,585,610,0,50,100
+STRESS-0551,Stress Product 0551,Bakery,Apex Foods Supply,Unit,601,586,611,5,50,100
+STRESS-0552,Stress Product 0552,Household,FreshFoods Wholesale,Unit,602,587,612,10,50,100
+STRESS-0553,Stress Product 0553,Beverages,Metro Beverages Co,Unit,603,588,613,15,50,100
+STRESS-0554,Stress Product 0554,Edible Oils,Apex Foods Supply,Unit,604,589,614,20,50,100
+STRESS-0555,Stress Product 0555,Grains,FreshFoods Wholesale,Unit,605,590,615,0,50,100
+STRESS-0556,Stress Product 0556,Spices,Metro Beverages Co,Unit,606,591,616,5,50,100
+STRESS-0557,Stress Product 0557,Snacks,Apex Foods Supply,Unit,607,592,617,10,50,100
+STRESS-0558,Stress Product 0558,Dairy,FreshFoods Wholesale,Unit,608,593,618,15,50,100
+STRESS-0559,Stress Product 0559,Bakery,Metro Beverages Co,Unit,609,594,619,20,50,100
+STRESS-0560,Stress Product 0560,Household,Apex Foods Supply,Unit,610,595,620,0,50,100
+STRESS-0561,Stress Product 0561,Beverages,FreshFoods Wholesale,Unit,611,596,621,5,50,100
+STRESS-0562,Stress Product 0562,Edible Oils,Metro Beverages Co,Unit,612,597,622,10,50,100
+STRESS-0563,Stress Product 0563,Grains,Apex Foods Supply,Unit,613,598,623,15,50,100
+STRESS-0564,Stress Product 0564,Spices,FreshFoods Wholesale,Unit,614,599,624,20,50,100
+STRESS-0565,Stress Product 0565,Snacks,Metro Beverages Co,Unit,615,600,625,0,50,100
+STRESS-0566,Stress Product 0566,Dairy,Apex Foods Supply,Unit,616,601,626,5,50,100
+STRESS-0567,Stress Product 0567,Bakery,FreshFoods Wholesale,Unit,617,602,627,10,50,100
+STRESS-0568,Stress Product 0568,Household,Metro Beverages Co,Unit,618,603,628,15,50,100
+STRESS-0569,Stress Product 0569,Beverages,Apex Foods Supply,Unit,619,604,629,20,50,100
+STRESS-0570,Stress Product 0570,Edible Oils,FreshFoods Wholesale,Unit,620,605,630,0,50,100
+STRESS-0571,Stress Product 0571,Grains,Metro Beverages Co,Unit,621,606,631,5,50,100
+STRESS-0572,Stress Product 0572,Spices,Apex Foods Supply,Unit,622,607,632,10,50,100
+STRESS-0573,Stress Product 0573,Snacks,FreshFoods Wholesale,Unit,623,608,633,15,50,100
+STRESS-0574,Stress Product 0574,Dairy,Metro Beverages Co,Unit,624,609,634,20,50,100
+STRESS-0575,Stress Product 0575,Bakery,Apex Foods Supply,Unit,625,610,635,0,50,100
+STRESS-0576,Stress Product 0576,Household,FreshFoods Wholesale,Unit,626,611,636,5,50,100
+STRESS-0577,Stress Product 0577,Beverages,Metro Beverages Co,Unit,627,612,637,10,50,100
+STRESS-0578,Stress Product 0578,Edible Oils,Apex Foods Supply,Unit,628,613,638,15,50,100
+STRESS-0579,Stress Product 0579,Grains,FreshFoods Wholesale,Unit,629,614,639,20,50,100
+STRESS-0580,Stress Product 0580,Spices,Metro Beverages Co,Unit,630,615,640,0,50,100
+STRESS-0581,Stress Product 0581,Snacks,Apex Foods Supply,Unit,631,616,641,5,50,100
+STRESS-0582,Stress Product 0582,Dairy,FreshFoods Wholesale,Unit,632,617,642,10,50,100
+STRESS-0583,Stress Product 0583,Bakery,Metro Beverages Co,Unit,633,618,643,15,50,100
+STRESS-0584,Stress Product 0584,Household,Apex Foods Supply,Unit,634,619,644,20,50,100
+STRESS-0585,Stress Product 0585,Beverages,FreshFoods Wholesale,Unit,635,620,645,0,50,100
+STRESS-0586,Stress Product 0586,Edible Oils,Metro Beverages Co,Unit,636,621,646,5,50,100
+STRESS-0587,Stress Product 0587,Grains,Apex Foods Supply,Unit,637,622,647,10,50,100
+STRESS-0588,Stress Product 0588,Spices,FreshFoods Wholesale,Unit,638,623,648,15,50,100
+STRESS-0589,Stress Product 0589,Snacks,Metro Beverages Co,Unit,639,624,649,20,50,100
+STRESS-0590,Stress Product 0590,Dairy,Apex Foods Supply,Unit,640,625,650,0,50,100
+STRESS-0591,Stress Product 0591,Bakery,FreshFoods Wholesale,Unit,641,626,651,5,50,100
+STRESS-0592,Stress Product 0592,Household,Metro Beverages Co,Unit,642,627,652,10,50,100
+STRESS-0593,Stress Product 0593,Beverages,Apex Foods Supply,Unit,643,628,653,15,50,100
+STRESS-0594,Stress Product 0594,Edible Oils,FreshFoods Wholesale,Unit,644,629,654,20,50,100
+STRESS-0595,Stress Product 0595,Grains,Metro Beverages Co,Unit,645,630,655,0,50,100
+STRESS-0596,Stress Product 0596,Spices,Apex Foods Supply,Unit,646,631,656,5,50,100
+STRESS-0597,Stress Product 0597,Snacks,FreshFoods Wholesale,Unit,647,632,657,10,50,100
+STRESS-0598,Stress Product 0598,Dairy,Metro Beverages Co,Unit,648,633,658,15,50,100
+STRESS-0599,Stress Product 0599,Bakery,Apex Foods Supply,Unit,649,634,659,20,50,100
+STRESS-0600,Stress Product 0600,Household,FreshFoods Wholesale,Unit,650,635,660,0,50,100
+STRESS-0601,Stress Product 0601,Beverages,Metro Beverages Co,Unit,651,636,661,5,50,100
+STRESS-0602,Stress Product 0602,Edible Oils,Apex Foods Supply,Unit,652,637,662,10,50,100
+STRESS-0603,Stress Product 0603,Grains,FreshFoods Wholesale,Unit,653,638,663,15,50,100
+STRESS-0604,Stress Product 0604,Spices,Metro Beverages Co,Unit,654,639,664,20,50,100
+STRESS-0605,Stress Product 0605,Snacks,Apex Foods Supply,Unit,655,640,665,0,50,100
+STRESS-0606,Stress Product 0606,Dairy,FreshFoods Wholesale,Unit,656,641,666,5,50,100
+STRESS-0607,Stress Product 0607,Bakery,Metro Beverages Co,Unit,657,642,667,10,50,100
+STRESS-0608,Stress Product 0608,Household,Apex Foods Supply,Unit,658,643,668,15,50,100
+STRESS-0609,Stress Product 0609,Beverages,FreshFoods Wholesale,Unit,659,644,669,20,50,100
+STRESS-0610,Stress Product 0610,Edible Oils,Metro Beverages Co,Unit,660,645,670,0,50,100
+STRESS-0611,Stress Product 0611,Grains,Apex Foods Supply,Unit,661,646,671,5,50,100
+STRESS-0612,Stress Product 0612,Spices,FreshFoods Wholesale,Unit,662,647,672,10,50,100
+STRESS-0613,Stress Product 0613,Snacks,Metro Beverages Co,Unit,663,648,673,15,50,100
+STRESS-0614,Stress Product 0614,Dairy,Apex Foods Supply,Unit,664,649,674,20,50,100
+STRESS-0615,Stress Product 0615,Bakery,FreshFoods Wholesale,Unit,665,650,675,0,50,100
+STRESS-0616,Stress Product 0616,Household,Metro Beverages Co,Unit,666,651,676,5,50,100
+STRESS-0617,Stress Product 0617,Beverages,Apex Foods Supply,Unit,667,652,677,10,50,100
+STRESS-0618,Stress Product 0618,Edible Oils,FreshFoods Wholesale,Unit,668,653,678,15,50,100
+STRESS-0619,Stress Product 0619,Grains,Metro Beverages Co,Unit,669,654,679,20,50,100
+STRESS-0620,Stress Product 0620,Spices,Apex Foods Supply,Unit,670,655,680,0,50,100
+STRESS-0621,Stress Product 0621,Snacks,FreshFoods Wholesale,Unit,671,656,681,5,50,100
+STRESS-0622,Stress Product 0622,Dairy,Metro Beverages Co,Unit,672,657,682,10,50,100
+STRESS-0623,Stress Product 0623,Bakery,Apex Foods Supply,Unit,673,658,683,15,50,100
+STRESS-0624,Stress Product 0624,Household,FreshFoods Wholesale,Unit,674,659,684,20,50,100
+STRESS-0625,Stress Product 0625,Beverages,Metro Beverages Co,Unit,675,660,685,0,50,100
+STRESS-0626,Stress Product 0626,Edible Oils,Apex Foods Supply,Unit,676,661,686,5,50,100
+STRESS-0627,Stress Product 0627,Grains,FreshFoods Wholesale,Unit,677,662,687,10,50,100
+STRESS-0628,Stress Product 0628,Spices,Metro Beverages Co,Unit,678,663,688,15,50,100
+STRESS-0629,Stress Product 0629,Snacks,Apex Foods Supply,Unit,679,664,689,20,50,100
+STRESS-0630,Stress Product 0630,Dairy,FreshFoods Wholesale,Unit,680,665,690,0,50,100
+STRESS-0631,Stress Product 0631,Bakery,Metro Beverages Co,Unit,681,666,691,5,50,100
+STRESS-0632,Stress Product 0632,Household,Apex Foods Supply,Unit,682,667,692,10,50,100
+STRESS-0633,Stress Product 0633,Beverages,FreshFoods Wholesale,Unit,683,668,693,15,50,100
+STRESS-0634,Stress Product 0634,Edible Oils,Metro Beverages Co,Unit,684,669,694,20,50,100
+STRESS-0635,Stress Product 0635,Grains,Apex Foods Supply,Unit,685,670,695,0,50,100
+STRESS-0636,Stress Product 0636,Spices,FreshFoods Wholesale,Unit,686,671,696,5,50,100
+STRESS-0637,Stress Product 0637,Snacks,Metro Beverages Co,Unit,687,672,697,10,50,100
+STRESS-0638,Stress Product 0638,Dairy,Apex Foods Supply,Unit,688,673,698,15,50,100
+STRESS-0639,Stress Product 0639,Bakery,FreshFoods Wholesale,Unit,689,674,699,20,50,100
+STRESS-0640,Stress Product 0640,Household,Metro Beverages Co,Unit,690,675,700,0,50,100
+STRESS-0641,Stress Product 0641,Beverages,Apex Foods Supply,Unit,691,676,701,5,50,100
+STRESS-0642,Stress Product 0642,Edible Oils,FreshFoods Wholesale,Unit,692,677,702,10,50,100
+STRESS-0643,Stress Product 0643,Grains,Metro Beverages Co,Unit,693,678,703,15,50,100
+STRESS-0644,Stress Product 0644,Spices,Apex Foods Supply,Unit,694,679,704,20,50,100
+STRESS-0645,Stress Product 0645,Snacks,FreshFoods Wholesale,Unit,695,680,705,0,50,100
+STRESS-0646,Stress Product 0646,Dairy,Metro Beverages Co,Unit,696,681,706,5,50,100
+STRESS-0647,Stress Product 0647,Bakery,Apex Foods Supply,Unit,697,682,707,10,50,100
+STRESS-0648,Stress Product 0648,Household,FreshFoods Wholesale,Unit,698,683,708,15,50,100
+STRESS-0649,Stress Product 0649,Beverages,Metro Beverages Co,Unit,699,684,709,20,50,100
+STRESS-0650,Stress Product 0650,Edible Oils,Apex Foods Supply,Unit,700,685,710,0,50,100
+STRESS-0651,Stress Product 0651,Grains,FreshFoods Wholesale,Unit,701,686,711,5,50,100
+STRESS-0652,Stress Product 0652,Spices,Metro Beverages Co,Unit,702,687,712,10,50,100
+STRESS-0653,Stress Product 0653,Snacks,Apex Foods Supply,Unit,703,688,713,15,50,100
+STRESS-0654,Stress Product 0654,Dairy,FreshFoods Wholesale,Unit,704,689,714,20,50,100
+STRESS-0655,Stress Product 0655,Bakery,Metro Beverages Co,Unit,705,690,715,0,50,100
+STRESS-0656,Stress Product 0656,Household,Apex Foods Supply,Unit,706,691,716,5,50,100
+STRESS-0657,Stress Product 0657,Beverages,FreshFoods Wholesale,Unit,707,692,717,10,50,100
+STRESS-0658,Stress Product 0658,Edible Oils,Metro Beverages Co,Unit,708,693,718,15,50,100
+STRESS-0659,Stress Product 0659,Grains,Apex Foods Supply,Unit,709,694,719,20,50,100
+STRESS-0660,Stress Product 0660,Spices,FreshFoods Wholesale,Unit,710,695,720,0,50,100
+STRESS-0661,Stress Product 0661,Snacks,Metro Beverages Co,Unit,711,696,721,5,50,100
+STRESS-0662,Stress Product 0662,Dairy,Apex Foods Supply,Unit,712,697,722,10,50,100
+STRESS-0663,Stress Product 0663,Bakery,FreshFoods Wholesale,Unit,713,698,723,15,50,100
+STRESS-0664,Stress Product 0664,Household,Metro Beverages Co,Unit,714,699,724,20,50,100
+STRESS-0665,Stress Product 0665,Beverages,Apex Foods Supply,Unit,715,700,725,0,50,100
+STRESS-0666,Stress Product 0666,Edible Oils,FreshFoods Wholesale,Unit,716,701,726,5,50,100
+STRESS-0667,Stress Product 0667,Grains,Metro Beverages Co,Unit,717,702,727,10,50,100
+STRESS-0668,Stress Product 0668,Spices,Apex Foods Supply,Unit,718,703,728,15,50,100
+STRESS-0669,Stress Product 0669,Snacks,FreshFoods Wholesale,Unit,719,704,729,20,50,100
+STRESS-0670,Stress Product 0670,Dairy,Metro Beverages Co,Unit,720,705,730,0,50,100
+STRESS-0671,Stress Product 0671,Bakery,Apex Foods Supply,Unit,721,706,731,5,50,100
+STRESS-0672,Stress Product 0672,Household,FreshFoods Wholesale,Unit,722,707,732,10,50,100
+STRESS-0673,Stress Product 0673,Beverages,Metro Beverages Co,Unit,723,708,733,15,50,100
+STRESS-0674,Stress Product 0674,Edible Oils,Apex Foods Supply,Unit,724,709,734,20,50,100
+STRESS-0675,Stress Product 0675,Grains,FreshFoods Wholesale,Unit,725,710,735,0,50,100
+STRESS-0676,Stress Product 0676,Spices,Metro Beverages Co,Unit,726,711,736,5,50,100
+STRESS-0677,Stress Product 0677,Snacks,Apex Foods Supply,Unit,727,712,737,10,50,100
+STRESS-0678,Stress Product 0678,Dairy,FreshFoods Wholesale,Unit,728,713,738,15,50,100
+STRESS-0679,Stress Product 0679,Bakery,Metro Beverages Co,Unit,729,714,739,20,50,100
+STRESS-0680,Stress Product 0680,Household,Apex Foods Supply,Unit,730,715,740,0,50,100
+STRESS-0681,Stress Product 0681,Beverages,FreshFoods Wholesale,Unit,731,716,741,5,50,100
+STRESS-0682,Stress Product 0682,Edible Oils,Metro Beverages Co,Unit,732,717,742,10,50,100
+STRESS-0683,Stress Product 0683,Grains,Apex Foods Supply,Unit,733,718,743,15,50,100
+STRESS-0684,Stress Product 0684,Spices,FreshFoods Wholesale,Unit,734,719,744,20,50,100
+STRESS-0685,Stress Product 0685,Snacks,Metro Beverages Co,Unit,735,720,745,0,50,100
+STRESS-0686,Stress Product 0686,Dairy,Apex Foods Supply,Unit,736,721,746,5,50,100
+STRESS-0687,Stress Product 0687,Bakery,FreshFoods Wholesale,Unit,737,722,747,10,50,100
+STRESS-0688,Stress Product 0688,Household,Metro Beverages Co,Unit,738,723,748,15,50,100
+STRESS-0689,Stress Product 0689,Beverages,Apex Foods Supply,Unit,739,724,749,20,50,100
+STRESS-0690,Stress Product 0690,Edible Oils,FreshFoods Wholesale,Unit,740,725,750,0,50,100
+STRESS-0691,Stress Product 0691,Grains,Metro Beverages Co,Unit,741,726,751,5,50,100
+STRESS-0692,Stress Product 0692,Spices,Apex Foods Supply,Unit,742,727,752,10,50,100
+STRESS-0693,Stress Product 0693,Snacks,FreshFoods Wholesale,Unit,743,728,753,15,50,100
+STRESS-0694,Stress Product 0694,Dairy,Metro Beverages Co,Unit,744,729,754,20,50,100
+STRESS-0695,Stress Product 0695,Bakery,Apex Foods Supply,Unit,745,730,755,0,50,100
+STRESS-0696,Stress Product 0696,Household,FreshFoods Wholesale,Unit,746,731,756,5,50,100
+STRESS-0697,Stress Product 0697,Beverages,Metro Beverages Co,Unit,747,732,757,10,50,100
+STRESS-0698,Stress Product 0698,Edible Oils,Apex Foods Supply,Unit,748,733,758,15,50,100
+STRESS-0699,Stress Product 0699,Grains,FreshFoods Wholesale,Unit,749,734,759,20,50,100
+STRESS-0700,Stress Product 0700,Spices,Metro Beverages Co,Unit,750,735,760,0,50,100
+STRESS-0701,Stress Product 0701,Snacks,Apex Foods Supply,Unit,751,736,761,5,50,100
+STRESS-0702,Stress Product 0702,Dairy,FreshFoods Wholesale,Unit,752,737,762,10,50,100
+STRESS-0703,Stress Product 0703,Bakery,Metro Beverages Co,Unit,753,738,763,15,50,100
+STRESS-0704,Stress Product 0704,Household,Apex Foods Supply,Unit,754,739,764,20,50,100
+STRESS-0705,Stress Product 0705,Beverages,FreshFoods Wholesale,Unit,755,740,765,0,50,100
+STRESS-0706,Stress Product 0706,Edible Oils,Metro Beverages Co,Unit,756,741,766,5,50,100
+STRESS-0707,Stress Product 0707,Grains,Apex Foods Supply,Unit,757,742,767,10,50,100
+STRESS-0708,Stress Product 0708,Spices,FreshFoods Wholesale,Unit,758,743,768,15,50,100
+STRESS-0709,Stress Product 0709,Snacks,Metro Beverages Co,Unit,759,744,769,20,50,100
+STRESS-0710,Stress Product 0710,Dairy,Apex Foods Supply,Unit,760,745,770,0,50,100
+STRESS-0711,Stress Product 0711,Bakery,FreshFoods Wholesale,Unit,761,746,771,5,50,100
+STRESS-0712,Stress Product 0712,Household,Metro Beverages Co,Unit,762,747,772,10,50,100
+STRESS-0713,Stress Product 0713,Beverages,Apex Foods Supply,Unit,763,748,773,15,50,100
+STRESS-0714,Stress Product 0714,Edible Oils,FreshFoods Wholesale,Unit,764,749,774,20,50,100
+STRESS-0715,Stress Product 0715,Grains,Metro Beverages Co,Unit,765,750,775,0,50,100
+STRESS-0716,Stress Product 0716,Spices,Apex Foods Supply,Unit,766,751,776,5,50,100
+STRESS-0717,Stress Product 0717,Snacks,FreshFoods Wholesale,Unit,767,752,777,10,50,100
+STRESS-0718,Stress Product 0718,Dairy,Metro Beverages Co,Unit,768,753,778,15,50,100
+STRESS-0719,Stress Product 0719,Bakery,Apex Foods Supply,Unit,769,754,779,20,50,100
+STRESS-0720,Stress Product 0720,Household,FreshFoods Wholesale,Unit,770,755,780,0,50,100
+STRESS-0721,Stress Product 0721,Beverages,Metro Beverages Co,Unit,771,756,781,5,50,100
+STRESS-0722,Stress Product 0722,Edible Oils,Apex Foods Supply,Unit,772,757,782,10,50,100
+STRESS-0723,Stress Product 0723,Grains,FreshFoods Wholesale,Unit,773,758,783,15,50,100
+STRESS-0724,Stress Product 0724,Spices,Metro Beverages Co,Unit,774,759,784,20,50,100
+STRESS-0725,Stress Product 0725,Snacks,Apex Foods Supply,Unit,775,760,785,0,50,100
+STRESS-0726,Stress Product 0726,Dairy,FreshFoods Wholesale,Unit,776,761,786,5,50,100
+STRESS-0727,Stress Product 0727,Bakery,Metro Beverages Co,Unit,777,762,787,10,50,100
+STRESS-0728,Stress Product 0728,Household,Apex Foods Supply,Unit,778,763,788,15,50,100
+STRESS-0729,Stress Product 0729,Beverages,FreshFoods Wholesale,Unit,779,764,789,20,50,100
+STRESS-0730,Stress Product 0730,Edible Oils,Metro Beverages Co,Unit,780,765,790,0,50,100
+STRESS-0731,Stress Product 0731,Grains,Apex Foods Supply,Unit,781,766,791,5,50,100
+STRESS-0732,Stress Product 0732,Spices,FreshFoods Wholesale,Unit,782,767,792,10,50,100
+STRESS-0733,Stress Product 0733,Snacks,Metro Beverages Co,Unit,783,768,793,15,50,100
+STRESS-0734,Stress Product 0734,Dairy,Apex Foods Supply,Unit,784,769,794,20,50,100
+STRESS-0735,Stress Product 0735,Bakery,FreshFoods Wholesale,Unit,785,770,795,0,50,100
+STRESS-0736,Stress Product 0736,Household,Metro Beverages Co,Unit,786,771,796,5,50,100
+STRESS-0737,Stress Product 0737,Beverages,Apex Foods Supply,Unit,787,772,797,10,50,100
+STRESS-0738,Stress Product 0738,Edible Oils,FreshFoods Wholesale,Unit,788,773,798,15,50,100
+STRESS-0739,Stress Product 0739,Grains,Metro Beverages Co,Unit,789,774,799,20,50,100
+STRESS-0740,Stress Product 0740,Spices,Apex Foods Supply,Unit,790,775,800,0,50,100
+STRESS-0741,Stress Product 0741,Snacks,FreshFoods Wholesale,Unit,791,776,801,5,50,100
+STRESS-0742,Stress Product 0742,Dairy,Metro Beverages Co,Unit,792,777,802,10,50,100
+STRESS-0743,Stress Product 0743,Bakery,Apex Foods Supply,Unit,793,778,803,15,50,100
+STRESS-0744,Stress Product 0744,Household,FreshFoods Wholesale,Unit,794,779,804,20,50,100
+STRESS-0745,Stress Product 0745,Beverages,Metro Beverages Co,Unit,795,780,805,0,50,100
+STRESS-0746,Stress Product 0746,Edible Oils,Apex Foods Supply,Unit,796,781,806,5,50,100
+STRESS-0747,Stress Product 0747,Grains,FreshFoods Wholesale,Unit,797,782,807,10,50,100
+STRESS-0748,Stress Product 0748,Spices,Metro Beverages Co,Unit,798,783,808,15,50,100
+STRESS-0749,Stress Product 0749,Snacks,Apex Foods Supply,Unit,799,784,809,20,50,100
+STRESS-0750,Stress Product 0750,Dairy,FreshFoods Wholesale,Unit,800,785,810,0,50,100
+STRESS-0751,Stress Product 0751,Bakery,Metro Beverages Co,Unit,801,786,811,5,50,100
+STRESS-0752,Stress Product 0752,Household,Apex Foods Supply,Unit,802,787,812,10,50,100
+STRESS-0753,Stress Product 0753,Beverages,FreshFoods Wholesale,Unit,803,788,813,15,50,100
+STRESS-0754,Stress Product 0754,Edible Oils,Metro Beverages Co,Unit,804,789,814,20,50,100
+STRESS-0755,Stress Product 0755,Grains,Apex Foods Supply,Unit,805,790,815,0,50,100
+STRESS-0756,Stress Product 0756,Spices,FreshFoods Wholesale,Unit,806,791,816,5,50,100
+STRESS-0757,Stress Product 0757,Snacks,Metro Beverages Co,Unit,807,792,817,10,50,100
+STRESS-0758,Stress Product 0758,Dairy,Apex Foods Supply,Unit,808,793,818,15,50,100
+STRESS-0759,Stress Product 0759,Bakery,FreshFoods Wholesale,Unit,809,794,819,20,50,100
+STRESS-0760,Stress Product 0760,Household,Metro Beverages Co,Unit,810,795,820,0,50,100
+STRESS-0761,Stress Product 0761,Beverages,Apex Foods Supply,Unit,811,796,821,5,50,100
+STRESS-0762,Stress Product 0762,Edible Oils,FreshFoods Wholesale,Unit,812,797,822,10,50,100
+STRESS-0763,Stress Product 0763,Grains,Metro Beverages Co,Unit,813,798,823,15,50,100
+STRESS-0764,Stress Product 0764,Spices,Apex Foods Supply,Unit,814,799,824,20,50,100
+STRESS-0765,Stress Product 0765,Snacks,FreshFoods Wholesale,Unit,815,800,825,0,50,100
+STRESS-0766,Stress Product 0766,Dairy,Metro Beverages Co,Unit,816,801,826,5,50,100
+STRESS-0767,Stress Product 0767,Bakery,Apex Foods Supply,Unit,817,802,827,10,50,100
+STRESS-0768,Stress Product 0768,Household,FreshFoods Wholesale,Unit,818,803,828,15,50,100
+STRESS-0769,Stress Product 0769,Beverages,Metro Beverages Co,Unit,819,804,829,20,50,100
+STRESS-0770,Stress Product 0770,Edible Oils,Apex Foods Supply,Unit,820,805,830,0,50,100
+STRESS-0771,Stress Product 0771,Grains,FreshFoods Wholesale,Unit,821,806,831,5,50,100
+STRESS-0772,Stress Product 0772,Spices,Metro Beverages Co,Unit,822,807,832,10,50,100
+STRESS-0773,Stress Product 0773,Snacks,Apex Foods Supply,Unit,823,808,833,15,50,100
+STRESS-0774,Stress Product 0774,Dairy,FreshFoods Wholesale,Unit,824,809,834,20,50,100
+STRESS-0775,Stress Product 0775,Bakery,Metro Beverages Co,Unit,825,810,835,0,50,100
+STRESS-0776,Stress Product 0776,Household,Apex Foods Supply,Unit,826,811,836,5,50,100
+STRESS-0777,Stress Product 0777,Beverages,FreshFoods Wholesale,Unit,827,812,837,10,50,100
+STRESS-0778,Stress Product 0778,Edible Oils,Metro Beverages Co,Unit,828,813,838,15,50,100
+STRESS-0779,Stress Product 0779,Grains,Apex Foods Supply,Unit,829,814,839,20,50,100
+STRESS-0780,Stress Product 0780,Spices,FreshFoods Wholesale,Unit,830,815,840,0,50,100
+STRESS-0781,Stress Product 0781,Snacks,Metro Beverages Co,Unit,831,816,841,5,50,100
+STRESS-0782,Stress Product 0782,Dairy,Apex Foods Supply,Unit,832,817,842,10,50,100
+STRESS-0783,Stress Product 0783,Bakery,FreshFoods Wholesale,Unit,833,818,843,15,50,100
+STRESS-0784,Stress Product 0784,Household,Metro Beverages Co,Unit,834,819,844,20,50,100
+STRESS-0785,Stress Product 0785,Beverages,Apex Foods Supply,Unit,835,820,845,0,50,100
+STRESS-0786,Stress Product 0786,Edible Oils,FreshFoods Wholesale,Unit,836,821,846,5,50,100
+STRESS-0787,Stress Product 0787,Grains,Metro Beverages Co,Unit,837,822,847,10,50,100
+STRESS-0788,Stress Product 0788,Spices,Apex Foods Supply,Unit,838,823,848,15,50,100
+STRESS-0789,Stress Product 0789,Snacks,FreshFoods Wholesale,Unit,839,824,849,20,50,100
+STRESS-0790,Stress Product 0790,Dairy,Metro Beverages Co,Unit,840,825,850,0,50,100
+STRESS-0791,Stress Product 0791,Bakery,Apex Foods Supply,Unit,841,826,851,5,50,100
+STRESS-0792,Stress Product 0792,Household,FreshFoods Wholesale,Unit,842,827,852,10,50,100
+STRESS-0793,Stress Product 0793,Beverages,Metro Beverages Co,Unit,843,828,853,15,50,100
+STRESS-0794,Stress Product 0794,Edible Oils,Apex Foods Supply,Unit,844,829,854,20,50,100
+STRESS-0795,Stress Product 0795,Grains,FreshFoods Wholesale,Unit,845,830,855,0,50,100
+STRESS-0796,Stress Product 0796,Spices,Metro Beverages Co,Unit,846,831,856,5,50,100
+STRESS-0797,Stress Product 0797,Snacks,Apex Foods Supply,Unit,847,832,857,10,50,100
+STRESS-0798,Stress Product 0798,Dairy,FreshFoods Wholesale,Unit,848,833,858,15,50,100
+STRESS-0799,Stress Product 0799,Bakery,Metro Beverages Co,Unit,849,834,859,20,50,100
+STRESS-0800,Stress Product 0800,Household,Apex Foods Supply,Unit,850,835,860,0,50,100
+STRESS-0801,Stress Product 0801,Beverages,FreshFoods Wholesale,Unit,851,836,861,5,50,100
+STRESS-0802,Stress Product 0802,Edible Oils,Metro Beverages Co,Unit,852,837,862,10,50,100
+STRESS-0803,Stress Product 0803,Grains,Apex Foods Supply,Unit,853,838,863,15,50,100
+STRESS-0804,Stress Product 0804,Spices,FreshFoods Wholesale,Unit,854,839,864,20,50,100
+STRESS-0805,Stress Product 0805,Snacks,Metro Beverages Co,Unit,855,840,865,0,50,100
+STRESS-0806,Stress Product 0806,Dairy,Apex Foods Supply,Unit,856,841,866,5,50,100
+STRESS-0807,Stress Product 0807,Bakery,FreshFoods Wholesale,Unit,857,842,867,10,50,100
+STRESS-0808,Stress Product 0808,Household,Metro Beverages Co,Unit,858,843,868,15,50,100
+STRESS-0809,Stress Product 0809,Beverages,Apex Foods Supply,Unit,859,844,869,20,50,100
+STRESS-0810,Stress Product 0810,Edible Oils,FreshFoods Wholesale,Unit,860,845,870,0,50,100
+STRESS-0811,Stress Product 0811,Grains,Metro Beverages Co,Unit,861,846,871,5,50,100
+STRESS-0812,Stress Product 0812,Spices,Apex Foods Supply,Unit,862,847,872,10,50,100
+STRESS-0813,Stress Product 0813,Snacks,FreshFoods Wholesale,Unit,863,848,873,15,50,100
+STRESS-0814,Stress Product 0814,Dairy,Metro Beverages Co,Unit,864,849,874,20,50,100
+STRESS-0815,Stress Product 0815,Bakery,Apex Foods Supply,Unit,865,850,875,0,50,100
+STRESS-0816,Stress Product 0816,Household,FreshFoods Wholesale,Unit,866,851,876,5,50,100
+STRESS-0817,Stress Product 0817,Beverages,Metro Beverages Co,Unit,867,852,877,10,50,100
+STRESS-0818,Stress Product 0818,Edible Oils,Apex Foods Supply,Unit,868,853,878,15,50,100
+STRESS-0819,Stress Product 0819,Grains,FreshFoods Wholesale,Unit,869,854,879,20,50,100
+STRESS-0820,Stress Product 0820,Spices,Metro Beverages Co,Unit,870,855,880,0,50,100
+STRESS-0821,Stress Product 0821,Snacks,Apex Foods Supply,Unit,871,856,881,5,50,100
+STRESS-0822,Stress Product 0822,Dairy,FreshFoods Wholesale,Unit,872,857,882,10,50,100
+STRESS-0823,Stress Product 0823,Bakery,Metro Beverages Co,Unit,873,858,883,15,50,100
+STRESS-0824,Stress Product 0824,Household,Apex Foods Supply,Unit,874,859,884,20,50,100
+STRESS-0825,Stress Product 0825,Beverages,FreshFoods Wholesale,Unit,875,860,885,0,50,100
+STRESS-0826,Stress Product 0826,Edible Oils,Metro Beverages Co,Unit,876,861,886,5,50,100
+STRESS-0827,Stress Product 0827,Grains,Apex Foods Supply,Unit,877,862,887,10,50,100
+STRESS-0828,Stress Product 0828,Spices,FreshFoods Wholesale,Unit,878,863,888,15,50,100
+STRESS-0829,Stress Product 0829,Snacks,Metro Beverages Co,Unit,879,864,889,20,50,100
+STRESS-0830,Stress Product 0830,Dairy,Apex Foods Supply,Unit,880,865,890,0,50,100
+STRESS-0831,Stress Product 0831,Bakery,FreshFoods Wholesale,Unit,881,866,891,5,50,100
+STRESS-0832,Stress Product 0832,Household,Metro Beverages Co,Unit,882,867,892,10,50,100
+STRESS-0833,Stress Product 0833,Beverages,Apex Foods Supply,Unit,883,868,893,15,50,100
+STRESS-0834,Stress Product 0834,Edible Oils,FreshFoods Wholesale,Unit,884,869,894,20,50,100
+STRESS-0835,Stress Product 0835,Grains,Metro Beverages Co,Unit,885,870,895,0,50,100
+STRESS-0836,Stress Product 0836,Spices,Apex Foods Supply,Unit,886,871,896,5,50,100
+STRESS-0837,Stress Product 0837,Snacks,FreshFoods Wholesale,Unit,887,872,897,10,50,100
+STRESS-0838,Stress Product 0838,Dairy,Metro Beverages Co,Unit,888,873,898,15,50,100
+STRESS-0839,Stress Product 0839,Bakery,Apex Foods Supply,Unit,889,874,899,20,50,100
+STRESS-0840,Stress Product 0840,Household,FreshFoods Wholesale,Unit,890,875,900,0,50,100
+STRESS-0841,Stress Product 0841,Beverages,Metro Beverages Co,Unit,891,876,901,5,50,100
+STRESS-0842,Stress Product 0842,Edible Oils,Apex Foods Supply,Unit,892,877,902,10,50,100
+STRESS-0843,Stress Product 0843,Grains,FreshFoods Wholesale,Unit,893,878,903,15,50,100
+STRESS-0844,Stress Product 0844,Spices,Metro Beverages Co,Unit,894,879,904,20,50,100
+STRESS-0845,Stress Product 0845,Snacks,Apex Foods Supply,Unit,895,880,905,0,50,100
+STRESS-0846,Stress Product 0846,Dairy,FreshFoods Wholesale,Unit,896,881,906,5,50,100
+STRESS-0847,Stress Product 0847,Bakery,Metro Beverages Co,Unit,897,882,907,10,50,100
+STRESS-0848,Stress Product 0848,Household,Apex Foods Supply,Unit,898,883,908,15,50,100
+STRESS-0849,Stress Product 0849,Beverages,FreshFoods Wholesale,Unit,899,884,909,20,50,100
+STRESS-0850,Stress Product 0850,Edible Oils,Metro Beverages Co,Unit,900,885,910,0,50,100
+STRESS-0851,Stress Product 0851,Grains,Apex Foods Supply,Unit,901,886,911,5,50,100
+STRESS-0852,Stress Product 0852,Spices,FreshFoods Wholesale,Unit,902,887,912,10,50,100
+STRESS-0853,Stress Product 0853,Snacks,Metro Beverages Co,Unit,903,888,913,15,50,100
+STRESS-0854,Stress Product 0854,Dairy,Apex Foods Supply,Unit,904,889,914,20,50,100
+STRESS-0855,Stress Product 0855,Bakery,FreshFoods Wholesale,Unit,905,890,915,0,50,100
+STRESS-0856,Stress Product 0856,Household,Metro Beverages Co,Unit,906,891,916,5,50,100
+STRESS-0857,Stress Product 0857,Beverages,Apex Foods Supply,Unit,907,892,917,10,50,100
+STRESS-0858,Stress Product 0858,Edible Oils,FreshFoods Wholesale,Unit,908,893,918,15,50,100
+STRESS-0859,Stress Product 0859,Grains,Metro Beverages Co,Unit,909,894,919,20,50,100
+STRESS-0860,Stress Product 0860,Spices,Apex Foods Supply,Unit,910,895,920,0,50,100
+STRESS-0861,Stress Product 0861,Snacks,FreshFoods Wholesale,Unit,911,896,921,5,50,100
+STRESS-0862,Stress Product 0862,Dairy,Metro Beverages Co,Unit,912,897,922,10,50,100
+STRESS-0863,Stress Product 0863,Bakery,Apex Foods Supply,Unit,913,898,923,15,50,100
+STRESS-0864,Stress Product 0864,Household,FreshFoods Wholesale,Unit,914,899,924,20,50,100
+STRESS-0865,Stress Product 0865,Beverages,Metro Beverages Co,Unit,915,900,925,0,50,100
+STRESS-0866,Stress Product 0866,Edible Oils,Apex Foods Supply,Unit,916,901,926,5,50,100
+STRESS-0867,Stress Product 0867,Grains,FreshFoods Wholesale,Unit,917,902,927,10,50,100
+STRESS-0868,Stress Product 0868,Spices,Metro Beverages Co,Unit,918,903,928,15,50,100
+STRESS-0869,Stress Product 0869,Snacks,Apex Foods Supply,Unit,919,904,929,20,50,100
+STRESS-0870,Stress Product 0870,Dairy,FreshFoods Wholesale,Unit,920,905,930,0,50,100
+STRESS-0871,Stress Product 0871,Bakery,Metro Beverages Co,Unit,921,906,931,5,50,100
+STRESS-0872,Stress Product 0872,Household,Apex Foods Supply,Unit,922,907,932,10,50,100
+STRESS-0873,Stress Product 0873,Beverages,FreshFoods Wholesale,Unit,923,908,933,15,50,100
+STRESS-0874,Stress Product 0874,Edible Oils,Metro Beverages Co,Unit,924,909,934,20,50,100
+STRESS-0875,Stress Product 0875,Grains,Apex Foods Supply,Unit,925,910,935,0,50,100
+STRESS-0876,Stress Product 0876,Spices,FreshFoods Wholesale,Unit,926,911,936,5,50,100
+STRESS-0877,Stress Product 0877,Snacks,Metro Beverages Co,Unit,927,912,937,10,50,100
+STRESS-0878,Stress Product 0878,Dairy,Apex Foods Supply,Unit,928,913,938,15,50,100
+STRESS-0879,Stress Product 0879,Bakery,FreshFoods Wholesale,Unit,929,914,939,20,50,100
+STRESS-0880,Stress Product 0880,Household,Metro Beverages Co,Unit,930,915,940,0,50,100
+STRESS-0881,Stress Product 0881,Beverages,Apex Foods Supply,Unit,931,916,941,5,50,100
+STRESS-0882,Stress Product 0882,Edible Oils,FreshFoods Wholesale,Unit,932,917,942,10,50,100
+STRESS-0883,Stress Product 0883,Grains,Metro Beverages Co,Unit,933,918,943,15,50,100
+STRESS-0884,Stress Product 0884,Spices,Apex Foods Supply,Unit,934,919,944,20,50,100
+STRESS-0885,Stress Product 0885,Snacks,FreshFoods Wholesale,Unit,935,920,945,0,50,100
+STRESS-0886,Stress Product 0886,Dairy,Metro Beverages Co,Unit,936,921,946,5,50,100
+STRESS-0887,Stress Product 0887,Bakery,Apex Foods Supply,Unit,937,922,947,10,50,100
+STRESS-0888,Stress Product 0888,Household,FreshFoods Wholesale,Unit,938,923,948,15,50,100
+STRESS-0889,Stress Product 0889,Beverages,Metro Beverages Co,Unit,939,924,949,20,50,100
+STRESS-0890,Stress Product 0890,Edible Oils,Apex Foods Supply,Unit,940,925,950,0,50,100
+STRESS-0891,Stress Product 0891,Grains,FreshFoods Wholesale,Unit,941,926,951,5,50,100
+STRESS-0892,Stress Product 0892,Spices,Metro Beverages Co,Unit,942,927,952,10,50,100
+STRESS-0893,Stress Product 0893,Snacks,Apex Foods Supply,Unit,943,928,953,15,50,100
+STRESS-0894,Stress Product 0894,Dairy,FreshFoods Wholesale,Unit,944,929,954,20,50,100
+STRESS-0895,Stress Product 0895,Bakery,Metro Beverages Co,Unit,945,930,955,0,50,100
+STRESS-0896,Stress Product 0896,Household,Apex Foods Supply,Unit,946,931,956,5,50,100
+STRESS-0897,Stress Product 0897,Beverages,FreshFoods Wholesale,Unit,947,932,957,10,50,100
+STRESS-0898,Stress Product 0898,Edible Oils,Metro Beverages Co,Unit,948,933,958,15,50,100
+STRESS-0899,Stress Product 0899,Grains,Apex Foods Supply,Unit,949,934,959,20,50,100
+STRESS-0900,Stress Product 0900,Spices,FreshFoods Wholesale,Unit,950,935,960,0,50,100
+STRESS-0901,Stress Product 0901,Snacks,Metro Beverages Co,Unit,951,936,961,5,50,100
+STRESS-0902,Stress Product 0902,Dairy,Apex Foods Supply,Unit,952,937,962,10,50,100
+STRESS-0903,Stress Product 0903,Bakery,FreshFoods Wholesale,Unit,953,938,963,15,50,100
+STRESS-0904,Stress Product 0904,Household,Metro Beverages Co,Unit,954,939,964,20,50,100
+STRESS-0905,Stress Product 0905,Beverages,Apex Foods Supply,Unit,955,940,965,0,50,100
+STRESS-0906,Stress Product 0906,Edible Oils,FreshFoods Wholesale,Unit,956,941,966,5,50,100
+STRESS-0907,Stress Product 0907,Grains,Metro Beverages Co,Unit,957,942,967,10,50,100
+STRESS-0908,Stress Product 0908,Spices,Apex Foods Supply,Unit,958,943,968,15,50,100
+STRESS-0909,Stress Product 0909,Snacks,FreshFoods Wholesale,Unit,959,944,969,20,50,100
+STRESS-0910,Stress Product 0910,Dairy,Metro Beverages Co,Unit,960,945,970,0,50,100
+STRESS-0911,Stress Product 0911,Bakery,Apex Foods Supply,Unit,961,946,971,5,50,100
+STRESS-0912,Stress Product 0912,Household,FreshFoods Wholesale,Unit,962,947,972,10,50,100
+STRESS-0913,Stress Product 0913,Beverages,Metro Beverages Co,Unit,963,948,973,15,50,100
+STRESS-0914,Stress Product 0914,Edible Oils,Apex Foods Supply,Unit,964,949,974,20,50,100
+STRESS-0915,Stress Product 0915,Grains,FreshFoods Wholesale,Unit,965,950,975,0,50,100
+STRESS-0916,Stress Product 0916,Spices,Metro Beverages Co,Unit,966,951,976,5,50,100
+STRESS-0917,Stress Product 0917,Snacks,Apex Foods Supply,Unit,967,952,977,10,50,100
+STRESS-0918,Stress Product 0918,Dairy,FreshFoods Wholesale,Unit,968,953,978,15,50,100
+STRESS-0919,Stress Product 0919,Bakery,Metro Beverages Co,Unit,969,954,979,20,50,100
+STRESS-0920,Stress Product 0920,Household,Apex Foods Supply,Unit,970,955,980,0,50,100
+STRESS-0921,Stress Product 0921,Beverages,FreshFoods Wholesale,Unit,971,956,981,5,50,100
+STRESS-0922,Stress Product 0922,Edible Oils,Metro Beverages Co,Unit,972,957,982,10,50,100
+STRESS-0923,Stress Product 0923,Grains,Apex Foods Supply,Unit,973,958,983,15,50,100
+STRESS-0924,Stress Product 0924,Spices,FreshFoods Wholesale,Unit,974,959,984,20,50,100
+STRESS-0925,Stress Product 0925,Snacks,Metro Beverages Co,Unit,975,960,985,0,50,100
+STRESS-0926,Stress Product 0926,Dairy,Apex Foods Supply,Unit,976,961,986,5,50,100
+STRESS-0927,Stress Product 0927,Bakery,FreshFoods Wholesale,Unit,977,962,987,10,50,100
+STRESS-0928,Stress Product 0928,Household,Metro Beverages Co,Unit,978,963,988,15,50,100
+STRESS-0929,Stress Product 0929,Beverages,Apex Foods Supply,Unit,979,964,989,20,50,100
+STRESS-0930,Stress Product 0930,Edible Oils,FreshFoods Wholesale,Unit,980,965,990,0,50,100
+STRESS-0931,Stress Product 0931,Grains,Metro Beverages Co,Unit,981,966,991,5,50,100
+STRESS-0932,Stress Product 0932,Spices,Apex Foods Supply,Unit,982,967,992,10,50,100
+STRESS-0933,Stress Product 0933,Snacks,FreshFoods Wholesale,Unit,983,968,993,15,50,100
+STRESS-0934,Stress Product 0934,Dairy,Metro Beverages Co,Unit,984,969,994,20,50,100
+STRESS-0935,Stress Product 0935,Bakery,Apex Foods Supply,Unit,985,970,995,0,50,100
+STRESS-0936,Stress Product 0936,Household,FreshFoods Wholesale,Unit,986,971,996,5,50,100
+STRESS-0937,Stress Product 0937,Beverages,Metro Beverages Co,Unit,987,972,997,10,50,100
+STRESS-0938,Stress Product 0938,Edible Oils,Apex Foods Supply,Unit,988,973,998,15,50,100
+STRESS-0939,Stress Product 0939,Grains,FreshFoods Wholesale,Unit,989,974,999,20,50,100
+STRESS-0940,Stress Product 0940,Spices,Metro Beverages Co,Unit,990,975,1000,0,50,100
+STRESS-0941,Stress Product 0941,Snacks,Apex Foods Supply,Unit,991,976,1001,5,50,100
+STRESS-0942,Stress Product 0942,Dairy,FreshFoods Wholesale,Unit,992,977,1002,10,50,100
+STRESS-0943,Stress Product 0943,Bakery,Metro Beverages Co,Unit,993,978,1003,15,50,100
+STRESS-0944,Stress Product 0944,Household,Apex Foods Supply,Unit,994,979,1004,20,50,100
+STRESS-0945,Stress Product 0945,Beverages,FreshFoods Wholesale,Unit,995,980,1005,0,50,100
+STRESS-0946,Stress Product 0946,Edible Oils,Metro Beverages Co,Unit,996,981,1006,5,50,100
+STRESS-0947,Stress Product 0947,Grains,Apex Foods Supply,Unit,997,982,1007,10,50,100
+STRESS-0948,Stress Product 0948,Spices,FreshFoods Wholesale,Unit,998,983,1008,15,50,100
+STRESS-0949,Stress Product 0949,Snacks,Metro Beverages Co,Unit,999,984,1009,20,50,100
+STRESS-0950,Stress Product 0950,Dairy,Apex Foods Supply,Unit,1000,985,1010,0,50,100
+STRESS-0951,Stress Product 0951,Bakery,FreshFoods Wholesale,Unit,1001,986,1011,5,50,100
+STRESS-0952,Stress Product 0952,Household,Metro Beverages Co,Unit,1002,987,1012,10,50,100
+STRESS-0953,Stress Product 0953,Beverages,Apex Foods Supply,Unit,1003,988,1013,15,50,100
+STRESS-0954,Stress Product 0954,Edible Oils,FreshFoods Wholesale,Unit,1004,989,1014,20,50,100
+STRESS-0955,Stress Product 0955,Grains,Metro Beverages Co,Unit,1005,990,1015,0,50,100
+STRESS-0956,Stress Product 0956,Spices,Apex Foods Supply,Unit,1006,991,1016,5,50,100
+STRESS-0957,Stress Product 0957,Snacks,FreshFoods Wholesale,Unit,1007,992,1017,10,50,100
+STRESS-0958,Stress Product 0958,Dairy,Metro Beverages Co,Unit,1008,993,1018,15,50,100
+STRESS-0959,Stress Product 0959,Bakery,Apex Foods Supply,Unit,1009,994,1019,20,50,100
+STRESS-0960,Stress Product 0960,Household,FreshFoods Wholesale,Unit,1010,995,1020,0,50,100
+STRESS-0961,Stress Product 0961,Beverages,Metro Beverages Co,Unit,1011,996,1021,5,50,100
+STRESS-0962,Stress Product 0962,Edible Oils,Apex Foods Supply,Unit,1012,997,1022,10,50,100
+STRESS-0963,Stress Product 0963,Grains,FreshFoods Wholesale,Unit,1013,998,1023,15,50,100
+STRESS-0964,Stress Product 0964,Spices,Metro Beverages Co,Unit,1014,999,1024,20,50,100
+STRESS-0965,Stress Product 0965,Snacks,Apex Foods Supply,Unit,1015,1000,1025,0,50,100
+STRESS-0966,Stress Product 0966,Dairy,FreshFoods Wholesale,Unit,1016,1001,1026,5,50,100
+STRESS-0967,Stress Product 0967,Bakery,Metro Beverages Co,Unit,1017,1002,1027,10,50,100
+STRESS-0968,Stress Product 0968,Household,Apex Foods Supply,Unit,1018,1003,1028,15,50,100
+STRESS-0969,Stress Product 0969,Beverages,FreshFoods Wholesale,Unit,1019,1004,1029,20,50,100
+STRESS-0970,Stress Product 0970,Edible Oils,Metro Beverages Co,Unit,1020,1005,1030,0,50,100
+STRESS-0971,Stress Product 0971,Grains,Apex Foods Supply,Unit,1021,1006,1031,5,50,100
+STRESS-0972,Stress Product 0972,Spices,FreshFoods Wholesale,Unit,1022,1007,1032,10,50,100
+STRESS-0973,Stress Product 0973,Snacks,Metro Beverages Co,Unit,1023,1008,1033,15,50,100
+STRESS-0974,Stress Product 0974,Dairy,Apex Foods Supply,Unit,1024,1009,1034,20,50,100
+STRESS-0975,Stress Product 0975,Bakery,FreshFoods Wholesale,Unit,1025,1010,1035,0,50,100
+STRESS-0976,Stress Product 0976,Household,Metro Beverages Co,Unit,1026,1011,1036,5,50,100
+STRESS-0977,Stress Product 0977,Beverages,Apex Foods Supply,Unit,1027,1012,1037,10,50,100
+STRESS-0978,Stress Product 0978,Edible Oils,FreshFoods Wholesale,Unit,1028,1013,1038,15,50,100
+STRESS-0979,Stress Product 0979,Grains,Metro Beverages Co,Unit,1029,1014,1039,20,50,100
+STRESS-0980,Stress Product 0980,Spices,Apex Foods Supply,Unit,1030,1015,1040,0,50,100
+STRESS-0981,Stress Product 0981,Snacks,FreshFoods Wholesale,Unit,1031,1016,1041,5,50,100
+STRESS-0982,Stress Product 0982,Dairy,Metro Beverages Co,Unit,1032,1017,1042,10,50,100
+STRESS-0983,Stress Product 0983,Bakery,Apex Foods Supply,Unit,1033,1018,1043,15,50,100
+STRESS-0984,Stress Product 0984,Household,FreshFoods Wholesale,Unit,1034,1019,1044,20,50,100
+STRESS-0985,Stress Product 0985,Beverages,Metro Beverages Co,Unit,1035,1020,1045,0,50,100
+STRESS-0986,Stress Product 0986,Edible Oils,Apex Foods Supply,Unit,1036,1021,1046,5,50,100
+STRESS-0987,Stress Product 0987,Grains,FreshFoods Wholesale,Unit,1037,1022,1047,10,50,100
+STRESS-0988,Stress Product 0988,Spices,Metro Beverages Co,Unit,1038,1023,1048,15,50,100
+STRESS-0989,Stress Product 0989,Snacks,Apex Foods Supply,Unit,1039,1024,1049,20,50,100
+STRESS-0990,Stress Product 0990,Dairy,FreshFoods Wholesale,Unit,1040,1025,1050,0,50,100
+STRESS-0991,Stress Product 0991,Bakery,Metro Beverages Co,Unit,1041,1026,1051,5,50,100
+STRESS-0992,Stress Product 0992,Household,Apex Foods Supply,Unit,1042,1027,1052,10,50,100
+STRESS-0993,Stress Product 0993,Beverages,FreshFoods Wholesale,Unit,1043,1028,1053,15,50,100
+STRESS-0994,Stress Product 0994,Edible Oils,Metro Beverages Co,Unit,1044,1029,1054,20,50,100
+STRESS-0995,Stress Product 0995,Grains,Apex Foods Supply,Unit,1045,1030,1055,0,50,100
+STRESS-0996,Stress Product 0996,Spices,FreshFoods Wholesale,Unit,1046,1031,1056,5,50,100
+STRESS-0997,Stress Product 0997,Snacks,Metro Beverages Co,Unit,1047,1032,1057,10,50,100
+STRESS-0998,Stress Product 0998,Dairy,Apex Foods Supply,Unit,1048,1033,1058,15,50,100
+STRESS-0999,Stress Product 0999,Bakery,FreshFoods Wholesale,Unit,1049,1034,1059,20,50,100
+STRESS-1000,Stress Product 1000,Household,Metro Beverages Co,Unit,1050,1035,1060,0,50,100
